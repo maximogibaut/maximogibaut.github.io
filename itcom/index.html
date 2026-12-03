@@ -461,7 +461,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
       </ol>
     </div>
     <div class="cm rv" aria-live="polite">
-      <div class="cm-top"><span class="av">TM</span><div><b data-i18n="yb">Tu marca</b><small data-i18n="pc">Comentarios del post</small></div><span class="tagx" data-i18n="ex">Ejemplo</span></div>
+      <div class="cm-top"><span class="av" data-i18n="av">TM</span><div><b data-i18n="yb">Tu marca</b><small data-i18n="pc">Comentarios del post</small></div><span class="tagx" data-i18n="ex">Ejemplo</span></div>
       <div class="cm-body" id="cmBody"></div>
       <div class="cm-foot"><span id="cmCountry"></span><div class="dots" id="cmDots" role="group" aria-label="Elegir conversación"></div></div>
     </div>
@@ -617,10 +617,10 @@ const EN={
  k2:'Community',h2b:'We reply <em>to every single person</em>',
  s2:"Whoever asks is about to buy. We answer comments and messages fast, in your brand's tone and the way each country speaks.",
  g1:"<strong>In your brand's tone</strong><span>Every reply sounds like you, not like a bot.</span>",
- g2:"<strong>In each country's own Spanish</strong><span>Argentina, Mexico or Spain: we talk like your customer.</span>",
+ g2:"<strong>In your customer's language</strong><span>Spanish or English, the way each country speaks.</span>",
  g3:'<strong>Questions that turn into sales</strong><span>Sizes, shipping, prices: nobody is left without an answer.</span>',
  g4:'<strong>A community that takes part</strong><span>Polls, giveaways and content from your own customers.</span>',
- yb:'Your brand',pc:'Post comments',ex:'Example',
+ yb:'Your brand',av:'YB',pc:'Post comments',ex:'Example',
  k3:'Work',h2c:'Pieces that <em>stop the scroll</em>',s3:"Sample pieces of ITCOM's creative direction and design for different industries. Tap one to see it bigger.",
  fall:'All',fneg:'Brands',
  k4:'Results',h2d:'Real numbers, <em>not promises</em>',
@@ -646,7 +646,7 @@ const D={
   steps:[['Diagnóstico','Analizamos tu cuenta y tu competencia.'],['Plan','Armamos el calendario del mes.'],['Producción','Guiones, diseño y edición con tu estilo.'],['Publicación','Publicamos y respondemos a tu comunidad.'],['Medición','Vemos qué funcionó y ajustamos.']],
   big:[['8M','vistas en su video más visto','TikTok @tatodin'],['+11M','vistas entre sus 5 videos más vistos','TikTok @tatodin'],['1M','vistas por mes para Farenvehn','Instagram y TikTok · 2025–2026'],['+1,4M','vistas en videos con marcas','Farenvehn, PlatinoGear, Esportunity, Redragon y Temu'],['1,1M','visualizaciones en 60 días','TikTok · +99,9% contra los 60 días anteriores'],['17K','seguidores en su cuenta personal','TikTok @tatodin'],['+40K','likes en el contenido de Farenvehn','Instagram y TikTok']],
   sub:{club:'Club de esports',riot:'Con Farenvehn',colab:'Colaboración',team:'Equipo de esports'},
-  piece:'Pieza de ejemplo',ago:'hace 2 min',author:'Autor',replied:'Respondido al instante',typing:'Escribiendo',cex:'Ejemplo · ',yb:'Tu marca',
+  piece:'Pieza de ejemplo',ago:'hace 2 min',author:'Autor',replied:'Respondido al instante',typing:'Escribiendo',cex:'Ejemplo · ',yb:'Tu marca',av:'TM',
   conv:'Conversación de ',err:'Completá tu nombre y el de tu negocio.',wa:'Hola ITCOM! Quiero info sobre sus servicios',
   msg:(n,b)=>'Hola ITCOM! Soy '+n+' de '+b+'.\nMe interesa que manejen las redes de mi negocio.'},
  en:{title:'ITCOM · Communication agency',
@@ -655,7 +655,7 @@ const D={
   steps:[['Diagnosis','We analyze your account and your competitors.'],['Plan',"We put together the month's calendar."],['Production','Scripts, design and editing in your style.'],['Publishing','We post and reply to your community.'],['Measurement','We check what worked and adjust.']],
   big:[['8M','views on his most-watched video','TikTok @tatodin'],['+11M','views across his top 5 videos','TikTok @tatodin'],['1M','monthly views for Farenvehn','Instagram and TikTok · 2025–2026'],['+1.4M','views on brand videos','Farenvehn, PlatinoGear, Esportunity, Redragon and Temu'],['1.1M','views in 60 days','TikTok · +99.9% vs. the previous 60 days'],['17K','followers on his personal account','TikTok @tatodin'],['+40K','likes on Farenvehn content','Instagram and TikTok']],
   sub:{club:'Esports club',riot:'With Farenvehn',colab:'Collaboration',team:'Esports team'},
-  piece:'Sample piece',ago:'2 min ago',author:'Author',replied:'Replied instantly',typing:'Typing',cex:'Example in Spanish · ',yb:'Your brand',
+  piece:'Sample piece',ago:'2 min ago',author:'Author',replied:'Replied instantly',typing:'Typing',cex:'Example · ',yb:'Your brand',av:'YB',
   conv:'Conversation from ',err:'Please add your name and your business name.',wa:"Hi ITCOM! I'd like info about your services",
   msg:(n,b)=>"Hi ITCOM! I'm "+n+' from '+b+".\nI'm interested in having you run my business's social media."}
 };
@@ -676,13 +676,20 @@ const WORKS=[
 ];
 const BARS=[['Farenvehn',990,'990K'],['PlatinoGear',204,'204K'],['Esportunity',117,'117K'],['Redragon',70,'70K'],['Temu',35,'35K']];
 const THUMBS=[['farenvehn-386k','385,8K','Farenvehn'],['tatodin-297k','296,8K','@tatodin'],['farenvehn-340k','340,2K','Farenvehn'],['platinogear-128k','128,4K','PlatinoGear'],['esportunity-117k','117,3K','Esportunity'],['farenvehn-136k','135,9K','Farenvehn'],['tatodin-191k','191K','@tatodin'],['farenvehn-128k','128,3K','Farenvehn'],['platinogear-54k','54,1K','PlatinoGear'],['redragon','Redragon','*colab'],['temu','Temu','*colab']];
-const CONV=[
- ['Argentina','Argentina','martu.fc','M','¿La de Portugal blanca la tienen en talle M?','¡Hola Martu! Sí, te escribimos por privado con los talles que quedan.'],
- ['México','Mexico','cami.rm','C','¿Cuánto tarda el envío a Monterrey?','¡Hola Cami! Te mandamos por mensaje el tiempo exacto para tu ciudad y el seguimiento.'],
- ['España','Spain','lu.madrid','L','¿Hacéis envíos a Madrid?','¡Hola Lu! Sí, claro. Os escribimos por privado con todos los detalles.'],
- ['Argentina','Argentina','fede.gym','F','¿Hasta qué hora abren los sábados?','¡Hola Fede! Te pasamos por privado los horarios de esta semana.'],
- ['Colombia','Colombia','nico.futbol','N','¿Es igual a la de la foto?','¡Sí, Nico! Te mandamos por privado fotos reales para que la veas bien.']
-];
+const CONV={
+ es:[
+  ['Argentina','martu.fc','M','¿La de Portugal blanca la tienen en talle M?','¡Hola Martu! Sí, te escribimos por privado con los talles que quedan.'],
+  ['México','cami.rm','C','¿Cuánto tarda el envío a Monterrey?','¡Hola Cami! Te mandamos por mensaje el tiempo exacto para tu ciudad y el seguimiento.'],
+  ['España','lu.madrid','L','¿Hacéis envíos a Madrid?','¡Hola Lu! Sí, claro. Os escribimos por privado con todos los detalles.'],
+  ['Argentina','fede.gym','F','¿Hasta qué hora abren los sábados?','¡Hola Fede! Te pasamos por privado los horarios de esta semana.'],
+  ['Colombia','nico.futbol','N','¿Es igual a la de la foto?','¡Sí, Nico! Te mandamos por privado fotos reales para que la veas bien.']],
+ en:[
+  ['USA','jake.fc','J','Do you have the white Portugal jersey in size M?',"Hi Jake! Yes, we'll DM you the sizes we have left."],
+  ['UK','ellie.ldn','E','How long does shipping to London take?',"Hi Ellie! We'll message you the exact time for your city and the tracking number."],
+  ['Canada','sam.to','S','Do you ship to Toronto?',"Hi Sam! Yes, of course. We'll DM you all the details."],
+  ['USA','mike.gym','M','What time do you close on Saturdays?',"Hi Mike! We'll DM you this week's opening hours."],
+  ['Australia','nick.fc','N','Is it the same as in the photo?',"Yes, Nick! We'll DM you real photos so you can see it up close."]]
+};
 
 /* ---------- idioma ---------- */
 let LANG='es';
@@ -806,23 +813,23 @@ function renderThumbs(){const th=THUMBS.map(t=>{const lab=t[2].charAt(0)==='*'?L
 
 /* ---------- comunidad: comentarios ---------- */
 const cmBody=$('#cmBody'), cmC=$('#cmCountry'), cmD=$('#cmDots'); let ccv=0, cmTimers=[];
-cmD.innerHTML=CONV.map((c,i)=>'<button class="dot" data-i="'+i+'"></button>').join('');
+cmD.innerHTML=CONV.es.map((c,i)=>'<button class="dot" data-i="'+i+'"></button>').join('');
 const cdots=$$('#cmDots .dot');
 function showConv(i){
-  cmTimers.forEach(clearTimeout);cmTimers=[];ccv=i;const c=CONV[i];
-  cdots.forEach((d,k)=>{d.classList.toggle('on',k===i);d.setAttribute('aria-label',L().conv+(LANG==='en'?CONV[k][1]:CONV[k][0]))});
-  cmC.textContent=L().cex+(LANG==='en'?c[1]:c[0]);
-  cmBody.innerHTML='<div class="msg q"><span class="av u">'+esc(c[3])+'</span><div><div class="bub"><span class="who">@'+esc(c[2])+'</span>'+esc(c[4])+'</div><span class="meta">'+esc(L().ago)+'</span></div></div>'
-    +'<div class="msg rep t"><span class="av">TM</span><div class="typing" aria-label="'+esc(L().typing)+'"><i></i><i></i><i></i></div></div>';
+  cmTimers.forEach(clearTimeout);cmTimers=[];ccv=i;const CV=CONV[LANG],c=CV[i];
+  cdots.forEach((d,k)=>{d.classList.toggle('on',k===i);d.setAttribute('aria-label',L().conv+CV[k][0])});
+  cmC.textContent=L().cex+c[0];
+  cmBody.innerHTML='<div class="msg q"><span class="av u">'+esc(c[2])+'</span><div><div class="bub"><span class="who">@'+esc(c[1])+'</span>'+esc(c[3])+'</div><span class="meta">'+esc(L().ago)+'</span></div></div>'
+    +'<div class="msg rep t"><span class="av">'+L().av+'</span><div class="typing" aria-label="'+esc(L().typing)+'"><i></i><i></i><i></i></div></div>';
   const q=cmBody.querySelector('.q'), t=cmBody.querySelector('.t');
   const step=(ms,fn)=>cmTimers.push(setTimeout(fn,RM?0:ms));
   step(80,()=>q.classList.add('in'));
   step(900,()=>t.classList.add('in'));
-  step(2300,()=>{t.outerHTML='<div class="msg rep a"><span class="av">TM</span><div><div class="bub"><span class="who">'+esc(L().yb)+'<em>'+esc(L().author)+'</em></span>'+esc(c[5])+'</div><span class="meta">'+esc(L().replied)+'</span></div></div>';
+  step(2300,()=>{t.outerHTML='<div class="msg rep a"><span class="av">'+L().av+'</span><div><div class="bub"><span class="who">'+esc(L().yb)+'<em>'+esc(L().author)+'</em></span>'+esc(c[4])+'</div><span class="meta">'+esc(L().replied)+'</span></div></div>';
     const a=cmBody.querySelector('.a');requestAnimationFrame(()=>a.classList.add('in'))});
 }
-let cmT=every(6500,()=>showConv((ccv+1)%CONV.length));
-cdots.forEach(d=>d.addEventListener('click',()=>{showConv(+d.dataset.i);if(cmT){clearInterval(cmT);cmT=every(8000,()=>showConv((ccv+1)%CONV.length))}}));
+let cmT=every(6500,()=>showConv((ccv+1)%CONV.es.length));
+cdots.forEach(d=>d.addEventListener('click',()=>{showConv(+d.dataset.i);if(cmT){clearInterval(cmT);cmT=every(8000,()=>showConv((ccv+1)%CONV.es.length))}}));
 
 /* ---------- contacto ---------- */
 const send=$('#send'), ferr=$('#ferr');
