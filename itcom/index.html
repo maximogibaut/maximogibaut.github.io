@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITCOM · Agencia de comunicación</title>
+<meta name="description" content="ITCOM maneja las redes de tu negocio con dirección creativa propia: estrategia, contenido, diseño y publicación.">
+<meta property="og:title" content="ITCOM · Agencia de comunicación">
+<meta property="og:description" content="Manejo de redes y dirección creativa para tu negocio.">
+<meta property="og:image" content="https://maximogibaut.github.io/itcom/assets/bg/oficina-2.webp">
+<meta property="og:url" content="https://maximogibaut.github.io/itcom/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fff'/%3E%3Ctext x='32' y='38' font-family='Arial Black,Arial' font-weight='900' font-size='17' text-anchor='middle' fill='%23111'%3EITC%3C/text%3E%3Crect x='18' y='45' width='28' height='5' rx='2.5' fill='%23ff6b1a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: ITCOM habla como sus propias piezas: directo, canchero, seguro. Español rioplatense.
+IDEA: la web se comporta como un feed de marca: todo rota, se mueve y se puede tocar.
+PICTURE: el mazo de piezas de ITCOM en el inicio y el carrusel de trabajos.
+COLOUR and TYPE: negro cálido, naranja ITCOM y blanco; Montserrat 900 itálica como en los posts, Inter para leer.
+LAYOUT: bandas a todo el ancho con las fotos de oficina de fondo; un solo servicio; contacto a WhatsApp.
+*/
+:root{
+  color-scheme:dark;
+  --bg:#0b0908;--s1:#141110;--s2:#1d1916;--s3:#272220;
+  --ink:#f7f2ed;--mut:#b8aca3;--dim:#8a7e76;
+  --line:rgba(255,255,255,.1);--line2:rgba(255,255,255,.18);
+  --or:#ff6b1a;--or2:#ff8d47;--orD:#c84a0c;
+  --r:20px;--wrap:1200px;
+  --sh:0 30px 70px -30px rgba(0,0,0,.8);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3,.disp{font-family:Montserrat,Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 max(4vw,18px)}
+.band{padding:clamp(72px,9vw,120px) 0;position:relative}
+.kick{display:inline-flex;align-items:center;gap:10px;font:800 .8rem/1 Montserrat,sans-serif;color:var(--or);margin-bottom:16px}
+.kick::before{content:"";width:22px;height:3px;border-radius:3px;background:var(--or)}
+.h2{font-size:clamp(2rem,4.2vw,3.25rem);font-weight:900}
+.h2 em{font-style:italic;color:var(--or)}
+.sub{color:var(--mut);font-size:1.06rem;max-width:58ch;margin-top:16px}
+.hl{display:inline-block;background:var(--or);color:#120a05;font-style:italic;font-weight:900;padding:.02em .22em;transform:skewX(-6deg);border-radius:4px}
+.hl>span{display:inline-block;transform:skewX(6deg)}
+:focus-visible{outline:3px solid var(--or2);outline-offset:3px;border-radius:8px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;font:800 .95rem/1 Montserrat,sans-serif;transition:transform .2s,background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn-or{background:var(--or);color:#160b04}
+.btn-or:hover{background:var(--or2);transform:translateY(-2px)}
+.btn-gh{border:1.5px solid var(--line2);color:var(--ink)}
+.btn-gh:hover{border-color:var(--or);color:var(--or2);transform:translateY(-2px)}
+
+/* logo */
+.logo{display:flex;align-items:center;gap:14px}
+.mk{background:#fff;border-radius:10px;padding:7px 13px 8px;display:flex;flex-direction:column;align-items:center;line-height:1}
+.mk b{font:900 1.02rem/1 Montserrat,sans-serif;color:#111;letter-spacing:.04em}
+.mk i{display:block;width:64%;height:3px;border-radius:3px;background:var(--or);margin-top:5px}
+.logo .tg{border-left:1.5px solid rgba(255,255,255,.35);padding-left:14px;font:600 .64rem/1.3 Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#e9e1da}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:60;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(11,9,8,.86);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.links{display:flex;gap:28px}
+.links a{font:600 .92rem/1 Inter,sans-serif;color:#e9e1da;opacity:.85;transition:.2s}
+.links a:hover{opacity:1;color:var(--or2)}
+.nav .btn{min-height:44px;padding:10px 20px}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line2);place-items:center}
+.burger span{display:block;width:18px;height:2px;background:#fff;border-radius:2px;box-shadow:0 6px 0 #fff,0 -6px 0 #fff}
+.mmenu{display:none}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;padding:110px 0 70px}
+.hbg{position:absolute;inset:0;z-index:0}
+.hbg div{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;transform:scale(1.04)}
+.hbg div.on{opacity:1;animation:kb 9s ease-out forwards}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.12)}}
+.hshade{position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(11,9,8,.96) 0%,rgba(11,9,8,.86) 42%,rgba(11,9,8,.55) 75%,rgba(11,9,8,.7) 100%),
+  radial-gradient(700px 420px at 88% 18%,rgba(255,107,26,.28),transparent 70%),
+  linear-gradient(0deg,var(--bg) 0%,transparent 26%)}
+.hgrid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;width:100%}
+.hero h1{font-size:clamp(2.3rem,5.2vw,4.3rem);font-weight:900}
+.rot{display:block;margin-top:.12em;height:1.18em;overflow:hidden}
+.rot .hl{transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .45s}
+.rot .hl.out{transform:skewX(-6deg) translateY(-110%);opacity:0}
+.rot .hl.pre{transform:skewX(-6deg) translateY(110%);opacity:0;transition:none}
+.lead{font-size:clamp(1.02rem,1.4vw,1.15rem);color:var(--mut);max-width:50ch;margin:22px 0 30px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.tick{margin-top:40px;max-width:440px;background:rgba(20,17,16,.72);border:1px solid var(--line);border-radius:18px;padding:18px 22px 20px;backdrop-filter:blur(8px);position:relative;overflow:hidden}
+.tick small{display:block;font:700 .74rem/1 Montserrat,sans-serif;color:var(--dim);margin-bottom:10px}
+.tk{display:flex;align-items:baseline;gap:14px;transition:opacity .35s,transform .35s}
+.tk.fade{opacity:0;transform:translateY(10px)}
+.tk b{font:900 italic clamp(2rem,3.4vw,2.6rem)/1 Montserrat,sans-serif;color:var(--or);white-space:nowrap}
+.tk span{color:#e9e1da;font-size:.98rem;line-height:1.35}
+.tbar{position:absolute;left:0;bottom:0;height:3px;background:var(--or);width:0}
+.tbar.run{animation:fill var(--dur,3.2s) linear forwards}
+@keyframes fill{to{width:100%}}
+
+/* deck */
+.deck{position:relative;height:min(560px,62vh);min-height:420px}
+.card{position:absolute;left:50%;top:50%;width:min(300px,68%);border-radius:16px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.08);transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .8s,filter .8s;will-change:transform}
+.card img{width:100%;height:auto}
+.card.p0{transform:translate(-50%,-50%) rotate(-3deg);z-index:4}
+.card.p1{transform:translate(-14%,-56%) rotate(7deg) scale(.9);z-index:3;filter:brightness(.62)}
+.card.p2{transform:translate(-86%,-58%) rotate(-11deg) scale(.84);z-index:2;filter:brightness(.45)}
+.card.p3{transform:translate(-50%,-40%) scale(.78);opacity:0;z-index:1}
+.chip{position:absolute;z-index:6;display:flex;align-items:center;gap:8px;background:#fff;color:#141110;border-radius:12px;padding:10px 14px;font:800 .84rem/1 Montserrat,sans-serif;box-shadow:var(--sh);animation:bob 5s ease-in-out infinite}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--or)}
+.dlab{position:absolute;right:2%;bottom:1%;z-index:6;font:600 .76rem/1 Inter,sans-serif;color:var(--dim)}
+.chip.c1{top:6%;right:0}
+.chip.c2{bottom:9%;left:0;background:var(--or);animation-delay:-2.5s}
+.chip.c2 i{background:#fff}
+@keyframes bob{50%{transform:translateY(-8px)}}
+
+/* marquee */
+.strip{border-block:1px solid var(--line);background:var(--s1);padding:22px 0;position:relative;z-index:3}
+.strip p{text-align:center;font:700 .78rem/1 Montserrat,sans-serif;color:var(--dim);margin-bottom:16px}
+.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-t{display:flex;gap:16px;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .mq-t{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.brand{display:flex;align-items:center;gap:12px;background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:10px 18px 10px 10px;flex:none}
+.brand img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:10px;padding:4px}
+.brand b{font:800 .95rem/1.1 Montserrat,sans-serif}
+.brand span{display:block;font-size:.78rem;color:var(--dim);font-weight:500}
+
+/* honest6 */
+.h6{background:linear-gradient(180deg,var(--bg),#120c09 50%,var(--bg))}
+.h6grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+.h6grid .gains{margin-top:28px}
+.cm{background:#fff;color:#141110;border-radius:24px;box-shadow:var(--sh);overflow:hidden}
+.cm-top{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid #eee}
+.cm-top b{display:block;font:800 .95rem/1.2 Montserrat,sans-serif}
+.cm-top small{font-size:.78rem;color:#777}
+.cm-top .tagx{margin-left:auto;background:#fff1e8;color:var(--orD);border:1px solid #ffd2b8;font:800 .7rem/1 Montserrat,sans-serif;padding:6px 10px;border-radius:999px}
+.av{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:900 .8rem/1 Montserrat,sans-serif;color:#fff;background:#0f2346}
+.av.u{background:#d9d3ce;color:#4a4440}
+.cm-body{padding:18px;display:grid;gap:16px;min-height:270px;align-content:start}
+.msg{display:flex;gap:10px;align-items:flex-start;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}
+.msg.in{opacity:1;transform:none}
+.msg.rep{margin-left:34px}
+.msg .bub{background:#f2efec;border-radius:4px 16px 16px 16px;padding:10px 13px;font-size:.93rem;line-height:1.45}
+.msg.rep .bub{background:#fff1e8;border:1px solid #ffd9c2}
+.msg .who{display:block;font:800 .8rem/1.2 Montserrat,sans-serif;margin-bottom:3px}
+.msg .who em{font-style:normal;font-weight:600;color:var(--orD);margin-left:6px;font-size:.72rem}
+.msg .meta{display:block;font-size:.74rem;color:#8a8380;margin-top:5px}
+.typing{display:flex;gap:4px;align-items:center;padding:12px 14px;background:#fff1e8;border-radius:4px 16px 16px 16px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--or);animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{0%,60%,100%{opacity:.25;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.cm-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 18px 14px;border-top:1px solid #eee}
+.cm-foot span{font:700 .8rem/1 Montserrat,sans-serif;color:#555}
+.cm-foot .dots{margin:0}
+.cm-foot .dot::before{background:#ddd}
+.cm-foot .dot.on::before{background:var(--or)}
+.h6t{font-size:1.4rem;font-weight:900;margin-bottom:16px}
+.gains{list-style:none;display:grid;gap:12px}
+.gains li{display:flex;gap:16px;align-items:flex-start;background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:16px 18px;transition:border-color .3s,transform .3s}
+.gains li:hover{border-color:rgba(255,107,26,.5);transform:translateX(4px)}
+.gains b{flex:none;font:900 italic 1.4rem/1 Montserrat,sans-serif;color:var(--or);width:36px}
+.gains strong{display:block;font:800 1rem/1.25 Montserrat,sans-serif}
+.gains span{color:var(--mut);font-size:.93rem}
+
+/* redes */
+.redes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.incl{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:26px 0 30px}
+.incl li{display:flex;gap:12px;align-items:center;background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.incl li i{flex:none;width:28px;height:28px;border-radius:8px;background:rgba(255,107,26,.15);color:var(--or);display:grid;place-items:center;font-style:normal;font-weight:900}
+.incl b{font:800 .95rem/1.2 Montserrat,sans-serif}
+.steps{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:28px;position:sticky;top:100px}
+.steps h3{font-size:1.35rem;font-weight:900;margin-bottom:12px}
+.steps>p{color:var(--mut);font-size:.95rem;margin-bottom:18px}
+.st{display:block;width:100%;text-align:left;border-top:1px solid var(--line);padding:16px 0;position:relative}
+.st .row{display:flex;align-items:center;gap:16px}
+.st .n{font:900 italic 1.5rem/1 Montserrat,sans-serif;color:var(--dim);width:42px;transition:color .3s}
+.st .t{font:800 1.08rem/1.2 Montserrat,sans-serif;color:#d9d0c9;transition:color .3s}
+.st .d{display:block;color:var(--mut);font-size:.95rem;max-height:0;overflow:hidden;opacity:0;transition:max-height .45s,opacity .45s,margin .45s;padding-left:58px}
+.st.on .n{color:var(--or)}
+.st.on .t{color:#fff}
+.st.on .d{max-height:120px;opacity:1;margin-top:8px}
+.st .pb{position:absolute;left:0;bottom:-1px;height:2px;background:var(--or);width:0}
+.st.on .pb.run{animation:fill var(--dur,4s) linear forwards}
+
+/* works */
+.whead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.fb{min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line2);font:700 .9rem/1 Montserrat,sans-serif;color:#e9e1da;transition:.2s}
+.fb:hover{border-color:var(--or)}
+.fb.on{background:var(--or);border-color:var(--or);color:#160b04}
+.rail{--gut:max(4vw,18px,calc((100vw - var(--wrap))/2 + 4vw));display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:34px var(--gut) 18px;scroll-padding-inline:var(--gut);margin-top:6px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.wk{flex:none;scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;height:var(--h,420px);aspect-ratio:var(--ar);background:var(--s2);box-shadow:var(--sh);transition:transform .35s}
+.wk:hover{transform:translateY(-8px)}
+.wk img{width:100%;height:100%;object-fit:cover}
+.wk .ex{position:absolute;top:10px;left:10px;background:rgba(11,9,8,.8);color:#fff;font:700 .7rem/1 Montserrat,sans-serif;padding:7px 10px;border-radius:999px;backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.15)}
+.wk .cap{position:absolute;left:10px;right:10px;bottom:10px;text-align:left;background:rgba(11,9,8,.82);backdrop-filter:blur(6px);border-radius:12px;padding:10px 12px;transform:translateY(8px);opacity:.92;transition:.3s}
+.wk:hover .cap{transform:none;opacity:1}
+.wk .cap b{display:block;font:800 .92rem/1.2 Montserrat,sans-serif}
+.wk .cap span{font-size:.8rem;color:var(--mut)}
+.wctl{display:flex;align-items:center;gap:14px;justify-content:flex-end}
+.arr{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line2);display:grid;place-items:center;font-size:1.2rem;transition:.2s}
+.arr:hover{border-color:var(--or);background:var(--or);color:#160b04}
+.wprog{flex:1;max-width:260px;height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.wprog i{display:block;height:100%;width:20%;background:var(--or);transition:width .4s,margin .4s}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(6,5,4,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:24px}
+.lb.on{display:flex}
+.lb img{max-height:80vh;max-width:min(92vw,640px);border-radius:14px;box-shadow:var(--sh)}
+.lb p{font:800 1rem/1.3 Montserrat,sans-serif;text-align:center}
+.lb p span{display:block;font:500 .88rem Inter,sans-serif;color:var(--mut)}
+.lb .x,.lb .pv,.lb .nx{position:absolute;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.1);font-size:1.4rem;display:grid;place-items:center;transition:.2s}
+.lb .x:hover,.lb .pv:hover,.lb .nx:hover{background:var(--or);color:#160b04}
+.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%}.lb .nx{right:18px;top:50%}
+
+/* results */
+.res{overflow:hidden}
+.res .bgfix{position:absolute;inset:0;background:url(assets/bg/oficina-3.webp) center/cover;opacity:.16}
+.res::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 500px at 10% 20%,rgba(255,107,26,.16),transparent 70%)}
+.res .wrap{position:relative}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px;margin-top:44px}
+.panel{background:rgba(20,17,16,.86);border:1px solid var(--line);border-radius:24px;padding:30px;backdrop-filter:blur(6px)}
+.big{min-height:250px;display:flex;flex-direction:column;justify-content:center}
+.big .v{font:900 italic clamp(4rem,10vw,7.4rem)/.95 Montserrat,sans-serif;color:var(--or);letter-spacing:-.03em;transition:opacity .35s,transform .35s}
+.big .c{font:800 clamp(1.15rem,2vw,1.5rem)/1.25 Montserrat,sans-serif;margin-top:14px;transition:opacity .35s .05s,transform .35s .05s}
+.big .s{color:var(--dim);font-size:.9rem;margin-top:8px;transition:opacity .35s .1s}
+.big.fade .v,.big.fade .c,.big.fade .s{opacity:0;transform:translateY(14px)}
+.dots{display:flex;gap:6px;margin-top:22px;flex-wrap:wrap}
+.dot{width:28px;height:28px;display:grid;place-items:center}
+.dot::before{content:"";width:22px;height:4px;border-radius:4px;background:var(--line2);transition:.3s}
+.dot.on::before{background:var(--or);width:28px}
+.panel h3{font-size:1.2rem;font-weight:900;margin-bottom:4px}
+.panel>small{color:var(--dim);font-size:.88rem}
+.bars{display:grid;gap:14px;margin-top:22px}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 64px;align-items:center;gap:12px;font-size:.92rem}
+.bar b{font-weight:600;color:#e9e1da}
+.bar .tr{height:12px;border-radius:12px;background:rgba(255,255,255,.07);overflow:hidden}
+.bar .tr i{display:block;height:100%;width:0;border-radius:12px;background:linear-gradient(90deg,var(--orD),var(--or2));transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.bar em{font-style:normal;font-weight:700;text-align:right;white-space:nowrap}
+.thumbs{margin-top:26px}
+.thumbs .mq-t{animation-duration:46s}
+.th{flex:none;width:150px;border-radius:12px;overflow:hidden;position:relative;aspect-ratio:9/13;background:var(--s2)}
+.th img{width:100%;height:100%;object-fit:cover}
+.th span{position:absolute;left:8px;bottom:8px;background:rgba(11,9,8,.85);border-radius:8px;padding:5px 8px;font:800 .78rem/1.15 Montserrat,sans-serif}
+.th span small{display:block;font:500 .7rem Inter,sans-serif;color:var(--mut)}
+.case{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:26px;align-items:center;margin-top:24px}
+.case .lg{width:72px;height:72px;border-radius:16px;background:#fff;display:grid;place-items:center;padding:8px}
+.case h3{font-size:1.3rem;font-weight:900}
+.case p{color:var(--mut);font-size:.95rem;margin-top:4px}
+.kpis{display:flex;gap:26px}
+.kpis div{text-align:right}
+.kpis b{display:block;font:900 italic 1.8rem/1 Montserrat,sans-serif;color:var(--or)}
+.kpis span{font-size:.8rem;color:var(--mut);white-space:nowrap}
+
+/* team */
+.team{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.ph{position:relative;max-width:400px;margin:0 auto;width:100%}
+.ph .ring{position:relative;aspect-ratio:1;border-radius:50%;padding:10px;overflow:hidden;isolation:isolate}
+.ph .ring::before{content:"";position:absolute;inset:-20%;z-index:-1;background:conic-gradient(from 200deg,var(--or),transparent 40%,var(--or2) 70%,var(--or));animation:spin 14s linear infinite}
+.ph .ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:6px solid var(--bg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ph .chip{top:auto;bottom:6%;right:-4%;left:auto}
+.ph .chip.c2{top:8%;left:-4%;bottom:auto;right:auto}
+.team h2 small{display:block;font:700 1rem/1.4 Inter,sans-serif;color:var(--or2);letter-spacing:0;margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.tags span{font-size:.86rem;font-weight:600;padding:8px 13px;border-radius:999px;background:var(--s2);border:1px solid var(--line)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.tools small{color:var(--dim);font-weight:600;margin-right:6px}
+.tools img{width:44px;height:44px;border-radius:12px;object-fit:cover;background:#fff;transition:transform .2s}
+.tools img:hover{transform:translateY(-4px) rotate(-4deg)}
+
+/* contact */
+.contact{overflow:hidden}
+.contact .bgfix{position:absolute;inset:0;background:url(assets/bg/oficina-1.webp) center/cover;opacity:.2}
+.contact::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 10%,rgba(11,9,8,.7) 60%,rgba(11,9,8,.85))}
+.contact .wrap{position:relative;z-index:1}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.chan{display:grid;gap:12px;margin-top:30px;max-width:420px}
+.chan>a,.chan>div{display:flex;align-items:center;gap:14px;background:rgba(20,17,16,.8);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.2s}
+.chan>a:hover{border-color:var(--or);transform:translateX(4px)}
+.chan i{flex:none;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;font-style:normal;color:#fff;font-size:1.1rem}
+.chan b{display:block;font:800 .95rem/1.2 Montserrat,sans-serif}
+.chan span{font-size:.88rem;color:var(--mut);overflow-wrap:anywhere}
+.form{background:rgba(20,17,16,.92);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:var(--sh)}
+.form h3{font-size:1.4rem;font-weight:900;margin-bottom:18px}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-size:.84rem;font-weight:600;color:#d9d0c9;margin-bottom:6px}
+.fld input,.fld textarea{width:100%;font:16px Inter,sans-serif;color:var(--ink);background:rgba(255,255,255,.05);border:1.5px solid var(--line2);border-radius:12px;padding:12px 14px;transition:.2s}
+.fld textarea{min-height:92px;resize:vertical}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--or)}
+.fld input::placeholder,.fld textarea::placeholder{color:#7d726b}
+.form .btn{width:100%;margin-top:6px}
+.fnote{font-size:.82rem;color:var(--dim);text-align:center;margin-top:10px}
+.ferr{color:#ff9a6b;font-size:.86rem;margin-top:8px;text-align:center;min-height:1.2em}
+
+footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
+.fin{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.fin p{color:var(--dim);font-size:.88rem}
+.flinks{display:flex;gap:20px;flex-wrap:wrap}
+.flinks a{font-size:.9rem;color:var(--mut)}
+.flinks a:hover{color:var(--or2)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:70;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.7)}
+.wa svg{width:32px;height:32px;fill:#fff}
+.wa::after{content:"";position:absolute;inset:0;border-radius:50%;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:980px){
+  .links,.nav .btn{display:none}
+  .burger{display:grid}
+  .mmenu{display:grid;position:fixed;top:76px;left:0;right:0;z-index:59;background:rgba(11,9,8,.97);border-bottom:1px solid var(--line);padding:8px max(4vw,18px) 20px;transform:translateY(-120%);visibility:hidden;transition:transform .35s,visibility .35s}
+  .mmenu.on{transform:none;visibility:visible}
+  .mmenu a{padding:14px 0;border-bottom:1px solid var(--line);font:700 1.05rem Montserrat,sans-serif}
+  .mmenu a.btn{border:0;margin-top:14px}
+  .hgrid,.redes,.rgrid,.team,.ngrid,.cgrid,.h6grid{grid-template-columns:minmax(0,1fr)}
+  .cm{position:static}
+      .steps{position:static}
+  .deck{height:470px;min-height:0}
+  .case{grid-template-columns:auto minmax(0,1fr)}
+  .kpis{grid-column:1/-1;justify-content:flex-start}
+  .kpis div{text-align:left}
+}
+@media(max-width:600px){
+  .logo .tg{display:none}
+  .hero{padding-top:100px}
+  .deck{height:400px}
+  .card{width:58%}
+  .chip{font-size:.76rem;padding:8px 11px}
+  .wk{--h:330px}
+  .whead .wctl{width:100%;justify-content:space-between}
+  .bar{grid-template-columns:86px minmax(0,1fr) 54px;font-size:.85rem}
+  .kpis{gap:18px;flex-wrap:wrap}
+  .panel,.form,.steps{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#inicio" class="logo" aria-label="ITCOM, inicio">
+      <span class="mk"><b>ITCOM</b><i></i></span>
+      <span class="tg">Agencia de<br>comunicación</span>
+    </a>
+    <nav class="links" aria-label="Secciones">
+      <a href="#redes">Servicio</a>
+      <a href="#comunidad">Comunidad</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#equipo">Equipo</a>
+    </nav>
+    <a href="#contacto" class="btn btn-or">Hablemos</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+<nav class="mmenu" id="mmenu" aria-label="Menú">
+  <a href="#redes">Servicio</a>
+  <a href="#comunidad">Comunidad</a>
+  <a href="#trabajos">Trabajos</a>
+  <a href="#resultados">Resultados</a>
+  <a href="#equipo">Equipo</a>
+  <a href="#contacto" class="btn btn-or">Hablemos</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hbg" id="hbg" aria-hidden="true">
+    <div class="on" style="background-image:url(assets/bg/oficina-2.webp)"></div>
+    <div style="background-image:url(assets/bg/oficina-1.webp)"></div>
+    <div style="background-image:url(assets/bg/oficina-3.webp)"></div>
+  </div>
+  <div class="hshade" aria-hidden="true"></div>
+  <div class="wrap hgrid">
+    <div>
+      <p class="kick">Community management · Dirección creativa</p>
+      <h1>Sin una buena red social, tu negocio
+        <span class="rot"><span class="hl" id="rotw"><span>no existe.</span></span></span>
+      </h1>
+      <p class="lead">En ITCOM hacemos que tu marca se vea, armamos comunidad y le respondemos a cada comentario y mensaje. Vos te ocupás de vender; nosotros, de que te elijan.</p>
+      <div class="ctas">
+        <a href="#contacto" class="btn btn-or">Quiero que manejen mis redes →</a>
+        <a href="#trabajos" class="btn btn-gh">Ver trabajos</a>
+      </div>
+      <div class="tick" aria-live="polite">
+        <small>Lo que ya hicimos en redes</small>
+        <div class="tk" id="tk"><b>8M</b><span>vistas en un solo video</span></div>
+        <i class="tbar" id="tbar"></i>
+      </div>
+    </div>
+    <div class="deck" id="deck" aria-label="Piezas de ITCOM">
+      <span class="chip c1"><i></i>Dirección creativa</span>
+      <span class="chip c2"><i></i>+1,4M vistas con marcas</span>
+      <span class="dlab">Piezas de ejemplo</span>
+    </div>
+  </div>
+</section>
+
+<!-- MARCAS -->
+<div class="strip">
+  <p>Marcas y equipos con los que trabajamos</p>
+  <div class="mq"><div class="mq-t" id="brands"></div></div>
+</div>
+
+<!-- REDES -->
+<section class="band" id="redes">
+  <div class="wrap redes">
+    <div>
+      <p class="kick rv">Servicio</p>
+      <h2 class="h2 rv">Tus redes, <em>de la mano de ITCOM</em></h2>
+      <p class="sub rv">Hacemos que te vean, armamos comunidad y le respondemos a cada persona. Vos atendés tu negocio.</p>
+      <ul class="incl rv">
+        <li><i>✓</i><b>Visibilidad</b></li>
+        <li><i>✓</i><b>Comunidad</b></li>
+        <li><i>✓</i><b>Respuesta a comentarios y mensajes</b></li>
+        <li><i>✓</i><b>Reels y TikToks</b></li>
+        <li><i>✓</i><b>Dirección creativa</b></li>
+        <li><i>✓</i><b>Informe mensual</b></li>
+      </ul>
+      <a href="#contacto" class="btn btn-or rv">Quiero que manejen mis redes →</a>
+    </div>
+    <div class="steps rv" id="steps">
+      <h3>Cómo trabajamos</h3>
+    </div>
+  </div>
+</section>
+
+<!-- COMUNIDAD -->
+<section class="band h6" id="comunidad">
+  <div class="wrap h6grid">
+    <div>
+      <p class="kick rv">Comunidad</p>
+      <h2 class="h2 rv">Le respondemos <em>a cada persona</em></h2>
+      <p class="sub rv">Quien pregunta está a punto de comprar. Contestamos comentarios y mensajes rápido, con el tono de tu marca y la forma de hablar de cada país.</p>
+      <ol class="gains">
+        <li class="rv"><b>01</b><div><strong>Con el tono de tu marca</strong><span>Cada respuesta suena a vos, no a un bot.</span></div></li>
+        <li class="rv"><b>02</b><div><strong>En el idioma de cada país</strong><span>Argentina, México o España: hablamos como tu cliente.</span></div></li>
+        <li class="rv"><b>03</b><div><strong>Dudas que terminan en ventas</strong><span>Talles, envíos, precios: nadie se queda sin respuesta.</span></div></li>
+        <li class="rv"><b>04</b><div><strong>Una comunidad que participa</strong><span>Encuestas, sorteos y contenido de tus propios clientes.</span></div></li>
+      </ol>
+    </div>
+    <div class="cm rv" aria-live="polite">
+      <div class="cm-top"><span class="av">TM</span><div><b>Tu marca</b><small>Comentarios del post</small></div><span class="tagx">Ejemplo</span></div>
+      <div class="cm-body" id="cmBody"></div>
+      <div class="cm-foot"><span id="cmCountry"></span><div class="dots" id="cmDots" role="group" aria-label="Elegir conversación"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRABAJOS -->
+<section class="band" id="trabajos" style="background:var(--s1)">
+  <div class="wrap whead">
+    <div>
+      <p class="kick rv">Trabajos</p>
+      <h2 class="h2 rv">Piezas que <em>frenan el scroll</em></h2>
+      <p class="sub rv">Piezas de ejemplo de dirección creativa y diseño de ITCOM, para distintos rubros. Tocá una para verla grande.</p>
+    </div>
+    <div class="filters rv" id="filters" role="group" aria-label="Filtrar trabajos">
+      <button class="fb on" data-f="all">Todos</button>
+      <button class="fb" data-f="neg">Marcas</button>
+      <button class="fb" data-f="itc">ITCOM</button>
+    </div>
+  </div>
+  <div class="rail" id="rail" aria-label="Carrusel de trabajos"></div>
+  <div class="wrap wctl">
+    <div class="wprog"><i id="wprog"></i></div>
+    <button class="arr" id="wprev" aria-label="Anterior">←</button>
+    <button class="arr" id="wnext" aria-label="Siguiente">→</button>
+  </div>
+</section>
+
+<!-- RESULTADOS -->
+<section class="band res" id="resultados">
+  <div class="bgfix" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="kick rv">Resultados</p>
+    <h2 class="h2 rv">Números reales, <em>no promesas</em></h2>
+    <p class="sub rv">Lo que logró Máximo Gibaut, fundador de ITCOM, con contenido propio y con marcas. Esa misma forma de trabajar es la que ponemos en tus redes.</p>
+    <div class="rgrid">
+      <div class="panel rv">
+        <div class="big" id="big" aria-live="polite"><div class="v"></div><div class="c"></div><div class="s"></div></div>
+        <div class="dots" id="bigdots" role="group" aria-label="Elegir dato"></div>
+      </div>
+      <div class="panel rv">
+        <h3>Vistas en videos con marcas</h3>
+        <small>+1,4M en total</small>
+        <div class="bars" id="bars"></div>
+      </div>
+    </div>
+    <div class="thumbs mq rv" aria-label="Videos destacados"><div class="mq-t" id="thumbs"></div></div>
+    <div class="panel case rv">
+      <div class="lg"><img src="assets/logos/farenvehn.webp" alt="Farenvehn"></div>
+      <div>
+        <h3>Caso Farenvehn: el contenido del club se volvió viral</h3>
+        <p>Junio 2025 a febrero 2026 · Instagram y TikTok. Videos creados y editados de cero, colaboraciones con Redragon y Riot Games e iniciativas para la comunidad de Valorant.</p>
+      </div>
+      <div class="kpis">
+        <div><b data-n="1" data-suf="M">1M</b><span>vistas por mes</span></div>
+        <div><b data-n="40" data-pre="+" data-suf="K">+40K</b><span>likes</span></div>
+        <div><b data-n="4">4</b><span>videos virales</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPO -->
+<section class="band" id="equipo">
+  <div class="wrap team">
+    <div class="ph rv">
+      <div class="ring"><img src="assets/maximo.webp" alt="Máximo Gibaut, fundador de ITCOM"></div>
+      <span class="chip c1"><i></i>8M vistas en un video</span>
+      <span class="chip c2"><i></i>17K seguidores</span>
+    </div>
+    <div>
+      <p class="kick rv">Quién está detrás</p>
+      <h2 class="h2 rv">Máximo Gibaut<small>Fundador de ITCOM y director creativo</small></h2>
+      <p class="sub rv">Creador de contenido, editor de video y community manager. Trabajó con clubes de esports y con marcas como Redragon, Riot Games, PlatinoGear, Esportunity y Temu. Estudia Comunicación Digital e Interactiva en UADE.</p>
+      <div class="tags rv">
+        <span>Video vertical</span><span>Estrategia de redes</span><span>Community management</span><span>Colaboraciones con marcas</span><span>Piezas gráficas</span><span>Guion</span><span>Contenido en vivo</span>
+      </div>
+      <div class="tools rv"><small>Herramientas</small>
+        <img src="assets/logos/premiere.webp" alt="Premiere" title="Premiere">
+        <img src="assets/logos/capcut.webp" alt="CapCut" title="CapCut">
+        <img src="assets/logos/canva.webp" alt="Canva" title="Canva">
+        <img src="assets/logos/kittl.webp" alt="Kittl" title="Kittl">
+        <img src="assets/logos/notion.webp" alt="Notion" title="Notion">
+        <img src="assets/logos/claude.webp" alt="Claude" title="Claude">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="band contact" id="contacto">
+  <div class="bgfix" aria-hidden="true"></div>
+  <div class="wrap cgrid">
+    <div>
+      <p class="kick rv">Contacto</p>
+      <h2 class="h2 rv">Hablemos de <em>tu marca</em></h2>
+      <p class="sub rv">Contanos qué hace tu negocio y qué necesitás. Te respondemos con una propuesta a medida, sin compromiso.</p>
+      <div class="chan rv">
+        <a href="https://wa.me/5491172535215?text=Hola%20ITCOM!%20Quiero%20info%20sobre%20sus%20servicios" target="_blank" rel="noopener"><i style="background:#25d366">✆</i><div><b>WhatsApp</b><span>+54 9 11 7253-5215</span></div></a>
+        <a href="mailto:maximo.gibaut@gmail.com"><i style="background:var(--or)">✉</i><div><b>Email</b><span>maximo.gibaut@gmail.com</span></div></a>
+      </div>
+    </div>
+    <form class="form rv" id="cform" novalidate>
+      <h3>Contanos tu proyecto</h3>
+      <div class="fld"><label for="fn">Nombre</label><input id="fn" placeholder="Tu nombre" autocomplete="name"></div>
+      <div class="fld"><label for="fb">Negocio</label><input id="fb" placeholder="Nombre de tu negocio"></div>
+      <div class="fld"><label for="fi">Instagram del negocio (opcional)</label><input id="fi" placeholder="@tunegocio"></div>
+      <div class="fld"><label for="fm">Mensaje</label><textarea id="fm" placeholder="Contanos un poco qué buscás…"></textarea></div>
+      <a class="btn btn-or" id="send" href="https://wa.me/5491172535215" target="_blank" rel="noopener">Enviar por WhatsApp →</a>
+      <p class="ferr" id="ferr" aria-live="polite"></p>
+      <p class="fnote">Se abre WhatsApp con tu mensaje listo para mandar.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fin">
+    <a href="#inicio" class="logo" aria-label="ITCOM"><span class="mk"><b>ITCOM</b><i></i></span><span class="tg">Agencia de<br>comunicación</span></a>
+    <p>© <span id="yr">2026</span> ITCOM · Agencia de comunicación · Buenos Aires</p>
+    <div class="flinks"><a href="#redes">Servicio</a><a href="#comunidad">Comunidad</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5491172535215?text=Hola%20ITCOM!%20Quiero%20info%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.7-.85-2-.95-.26-.1-.45-.15-.64.15-.19.29-.73.94-.9 1.13-.16.19-.33.21-.62.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.5.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.08-.15-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49l-.55-.01c-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38s1.02 2.76 1.17 2.95c.15.19 2.01 3.07 4.87 4.31.68.29 1.21.47 1.62.6.68.22 1.3.19 1.79.11.55-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34zM12 2a10 10 0 00-8.6 15.06L2 22l5.05-1.32A10 10 0 1012 2z"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Trabajo ampliado">
+  <button class="x" id="lbx" aria-label="Cerrar">✕</button>
+  <button class="pv" id="lbp" aria-label="Anterior">‹</button>
+  <img id="lbi" alt="">
+  <p id="lbc"></p>
+  <button class="nx" id="lbn" aria-label="Siguiente">›</button>
+</div>
+
+<script>
+{
+const WA='5491172535215';
+const RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const A=p=>(window.__IMG&&window.__IMG[p])||p;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function every(ms,fn){ if(RM) return null; return setInterval(fn,ms); }
+
+/* ---------- datos ---------- */
+const WORDS=['no existe.','no vende.','no se ve.','no crece.'];
+const TICK=[['8M','vistas en un solo video'],['+1,4M','vistas en videos con marcas'],['1M','vistas por mes para un club de esports'],['17K','seguidores, desde cero']];
+const DECK=['honest6-camisetas-del-dia','honest6-portugal','honest6-destacadas','resortes-alfredo','kiddo-burger','wakeup-prensa','itcom-red-social'];
+const BRANDS=[['farenvehn.webp','Farenvehn','Club de esports'],['riot.webp','Riot Games','Con Farenvehn'],['redragon.webp','Redragon','Colaboración'],['temu.svg','Temu','Colaboración'],['platinogear.webp','PlatinoGear','Colaboración'],['esportunity.webp','Esportunity','Colaboración'],['oxen.webp','Oxen','Equipo de esports']];
+const STEPS=[['01','Diagnóstico','Analizamos tu cuenta y tu competencia.'],['02','Plan','Armamos el calendario del mes.'],['03','Producción','Guiones, diseño y edición con tu estilo.'],['04','Publicación','Publicamos y respondemos a tu comunidad.'],['05','Medición','Vemos qué funcionó y ajustamos.']];
+const WORKS=[
+ ['honest6-camisetas-del-dia',619/1100,'Honest6','Indumentaria · Camisetas del día','neg'],
+ ['honest6-destacadas',619/1100,'Honest6','Indumentaria · Nuevo ingreso','neg'],
+ ['honest6-portugal',619/1100,'Honest6','Indumentaria · Colección Portugal','neg'],
+ ['honest6-nuevo-ingreso',619/1100,'Honest6','Indumentaria · Nuevo ingreso','neg'],
+ ['honest6',619/1100,'Honest6','Indumentaria · Historia','neg'],
+ ['resortes-alfredo',825/1100,'Resortes Alfredo','Industria · Post educativo','neg'],
+ ['wakeup-prensa',619/1100,'WAKE UP!','Gimnasio · Portada de reel','neg'],
+ ['kiddo-burger',880/1100,'Hamburguesas Kiddo','Gastronomía · Lanzamiento con sorteo','neg'],
+ ['resortes-alfredo-historia',619/1100,'Resortes Alfredo','Industria · Historia','neg'],
+ ['itcom-red-social',825/1100,'ITCOM','Marca propia · Post','itc'],
+ ['itcom-visibilidad',880/1100,'ITCOM','Marca propia · Post','itc']
+];
+const BIG=[['8M','vistas en su video más visto','TikTok @tatodin'],['+11M','vistas entre sus 5 videos más vistos','TikTok @tatodin'],['1M','vistas por mes para Farenvehn','Instagram y TikTok · 2025–2026'],['+1,4M','vistas en videos con marcas','Farenvehn, PlatinoGear, Esportunity, Redragon y Temu'],['1,1M','visualizaciones en 60 días','TikTok · +99,9% contra los 60 días anteriores'],['17K','seguidores en su cuenta personal','TikTok @tatodin'],['+40K','likes en el contenido de Farenvehn','Instagram y TikTok']];
+const BARS=[['Farenvehn',990,'990K'],['PlatinoGear',204,'204K'],['Esportunity',117,'117K'],['Redragon',70,'70K'],['Temu',35,'35K']];
+const THUMBS=[['farenvehn-386k','385,8K','Farenvehn'],['tatodin-297k','296,8K','@tatodin'],['farenvehn-340k','340,2K','Farenvehn'],['platinogear-128k','128,4K','PlatinoGear'],['esportunity-117k','117,3K','Esportunity'],['farenvehn-136k','135,9K','Farenvehn'],['tatodin-191k','191K','@tatodin'],['farenvehn-128k','128,3K','Farenvehn'],['platinogear-54k','54,1K','PlatinoGear'],['redragon','Redragon','Colaboración'],['temu','Temu','Colaboración']];
+
+/* ---------- nav ---------- */
+const nav=$('#nav'), mm=$('#mmenu'), bg=$('#burger');
+const onScroll=()=>nav.classList.toggle('solid',window.scrollY>30);
+onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+bg.addEventListener('click',()=>{const o=mm.classList.toggle('on');bg.setAttribute('aria-expanded',o)});
+$$('#mmenu a').forEach(a=>a.addEventListener('click',()=>{mm.classList.remove('on');bg.setAttribute('aria-expanded','false')}));
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- hero: fondos ---------- */
+const slides=$$('#hbg div'); let hs=0;
+every(6500,()=>{slides[hs].classList.remove('on');hs=(hs+1)%slides.length;slides[hs].classList.add('on')});
+
+/* ---------- hero: palabra que rota ---------- */
+const rw=$('#rotw'); let wi=0;
+every(2600,()=>{
+  rw.classList.add('out');
+  setTimeout(()=>{wi=(wi+1)%WORDS.length;rw.firstChild.textContent=WORDS[wi];rw.classList.remove('out');rw.classList.add('pre');
+    void rw.offsetWidth;rw.classList.remove('pre')},450);
+});
+
+/* ---------- hero: datos que rotan ---------- */
+const tk=$('#tk'), tb=$('#tbar'); let ti=0;
+function runBar(el,ms){el.classList.remove('run');el.style.setProperty('--dur',ms+'ms');void el.offsetWidth;el.classList.add('run')}
+if(!RM) runBar(tb,3200);
+every(3200,()=>{
+  tk.classList.add('fade');
+  setTimeout(()=>{ti=(ti+1)%TICK.length;tk.children[0].textContent=TICK[ti][0];tk.children[1].textContent=TICK[ti][1];tk.classList.remove('fade');runBar(tb,3200)},350);
+});
+
+/* ---------- hero: mazo de piezas ---------- */
+const deck=$('#deck');
+DECK.forEach((n,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML='<img src="'+A('assets/work/'+n+'.webp')+'" alt="">';deck.appendChild(d)});
+const cards=$$('#deck .card'); let di=0;
+function placeDeck(){cards.forEach((c,i)=>{const p=(i-di+cards.length)%cards.length;c.className='card p'+Math.min(p,3)})}
+placeDeck();
+every(2800,()=>{di=(di+1)%cards.length;placeDeck()});
+deck.addEventListener('click',()=>{di=(di+1)%cards.length;placeDeck()});
+
+/* ---------- marcas ---------- */
+const bh=BRANDS.map(b=>'<div class="brand"><img src="'+A('assets/logos/'+b[0])+'" alt=""><div><b>'+esc(b[1])+'</b><span>'+esc(b[2])+'</span></div></div>').join('');
+$('#brands').innerHTML=bh+bh;
+
+/* ---------- pasos ---------- */
+const stWrap=$('#steps');
+stWrap.insertAdjacentHTML('beforeend',STEPS.map((s,i)=>'<button class="st" data-i="'+i+'"><span class="row"><span class="n">'+s[0]+'</span><span class="t">'+s[1]+'</span></span><span class="d">'+s[2]+'</span><i class="pb"></i></button>').join(''));
+const sts=$$('#steps .st'); let si=0, stT=null, stHover=false;
+function setStep(i){si=i;sts.forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-expanded',k===i)});if(!RM&&!stHover) runBar(sts[i].querySelector('.pb'),4000)}
+setStep(0);
+stT=every(4000,()=>{if(!stHover) setStep((si+1)%sts.length)});
+sts.forEach(b=>b.addEventListener('click',()=>setStep(+b.dataset.i)));
+stWrap.addEventListener('pointerenter',()=>{stHover=true});
+stWrap.addEventListener('pointerleave',()=>{stHover=false;setStep(si)});
+
+/* ---------- trabajos ---------- */
+const rail=$('#rail'), prog=$('#wprog'); let list=WORKS.slice(), wPause=false;
+function renderWorks(f){
+  list=WORKS.filter(w=>f==='all'||w[4]===f);
+  rail.innerHTML=list.map((w,i)=>'<button class="wk" data-i="'+i+'" style="--ar:'+w[1]+'"><img src="'+A('assets/work/'+w[0]+'.webp')+'" alt="'+esc(w[2]+' · '+w[3])+' (pieza de ejemplo)" loading="lazy"><span class="ex">Pieza de ejemplo</span><span class="cap"><b>'+esc(w[2])+'</b><span>'+esc(w[3])+'</span></span></button>').join('');
+  rail.scrollLeft=0; updProg();
+  $$('#rail .wk').forEach(b=>b.addEventListener('click',()=>openLb(+b.dataset.i)));
+}
+function updProg(){const max=rail.scrollWidth-rail.clientWidth;const vis=Math.min(1,rail.clientWidth/rail.scrollWidth);prog.style.width=(vis*100)+'%';prog.style.marginLeft=(max>0?(rail.scrollLeft/max)*(100-vis*100):0)+'%'}
+function stepRail(dir){const c=rail.querySelector('.wk');if(!c)return;const w=c.getBoundingClientRect().width+18;const max=rail.scrollWidth-rail.clientWidth;
+  if(dir>0&&rail.scrollLeft>=max-4) rail.scrollTo({left:0}); else if(dir<0&&rail.scrollLeft<=4) rail.scrollTo({left:max}); else rail.scrollBy({left:dir*w})}
+rail.addEventListener('scroll',updProg,{passive:true});
+window.addEventListener('resize',updProg);
+$('#wnext').addEventListener('click',()=>stepRail(1));
+$('#wprev').addEventListener('click',()=>stepRail(-1));
+['pointerenter','focusin','touchstart'].forEach(ev=>rail.addEventListener(ev,()=>{wPause=true},{passive:true}));
+rail.addEventListener('pointerleave',()=>{wPause=false});
+every(3000,()=>{if(!wPause&&!lbOpen&&inView(rail)) stepRail(1)});
+$$('#filters .fb').forEach(b=>b.addEventListener('click',()=>{$$('#filters .fb').forEach(x=>x.classList.toggle('on',x===b));renderWorks(b.dataset.f)}));
+document.addEventListener('keydown',e=>{if(lbOpen)return;if(document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#rail')){if(e.key==='ArrowRight'){e.preventDefault();stepRail(1)}if(e.key==='ArrowLeft'){e.preventDefault();stepRail(-1)}}});
+
+/* lightbox */
+const lb=$('#lb'), lbi=$('#lbi'), lbc=$('#lbc'); let lbOpen=false, li=0;
+function showLb(i){li=(i+list.length)%list.length;const w=list[li];lbi.src=A('assets/work/'+w[0]+'.webp');lbi.alt=w[2]+' · '+w[3];lbc.innerHTML=esc(w[2])+'<span>'+esc(w[3])+' · Pieza de ejemplo</span>'}
+function openLb(i){lbOpen=true;showLb(i);lb.classList.add('on');$('#lbx').focus()}
+function closeLb(){lbOpen=false;lb.classList.remove('on')}
+$('#lbx').addEventListener('click',closeLb);
+$('#lbp').addEventListener('click',()=>showLb(li-1));
+$('#lbn').addEventListener('click',()=>showLb(li+1));
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+document.addEventListener('keydown',e=>{if(!lbOpen)return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')showLb(li+1);if(e.key==='ArrowLeft')showLb(li-1)});
+
+/* ---------- resultados ---------- */
+const big=$('#big'), bd=$('#bigdots'); let bi=0;
+bd.innerHTML=BIG.map((b,i)=>'<button class="dot" data-i="'+i+'" aria-label="'+esc(b[0]+' '+b[1])+'"></button>').join('');
+const bdots=$$('#bigdots .dot');
+function setBig(i,anim){bi=i;const f=()=>{big.querySelector('.v').textContent=BIG[i][0];big.querySelector('.c').textContent=BIG[i][1];big.querySelector('.s').textContent=BIG[i][2];big.classList.remove('fade')};
+  bdots.forEach((d,k)=>d.classList.toggle('on',k===i));if(anim){big.classList.add('fade');setTimeout(f,330)}else f()}
+setBig(0,false);
+let bigT=every(3600,()=>setBig((bi+1)%BIG.length,true));
+bdots.forEach(d=>d.addEventListener('click',()=>{setBig(+d.dataset.i,true);if(bigT){clearInterval(bigT);bigT=every(5000,()=>setBig((bi+1)%BIG.length,true))}}));
+const maxB=Math.max(...BARS.map(b=>b[1]));
+$('#bars').innerHTML=BARS.map(b=>'<div class="bar"><b>'+esc(b[0])+'</b><span class="tr"><i data-w="'+Math.max(4,b[1]/maxB*100)+'"></i></span><em>'+esc(b[2])+'</em></div>').join('');
+const th=THUMBS.map(t=>'<div class="th"><img src="'+A('assets/thumbs/'+t[0]+'.webp')+'" alt="" loading="lazy"><span>'+esc(t[1])+'<small>'+esc(t[2])+'</small></span></div>').join('');
+$('#thumbs').innerHTML=th+th;
+
+/* ---------- comunidad: comentarios ---------- */
+const CONV=[
+ ['Argentina','martu.fc','M','¿La de Portugal blanca la tienen en talle M?','¡Hola Martu! Sí, te escribimos por privado con los talles que quedan.'],
+ ['México','cami.rm','C','¿Cuánto tarda el envío a Monterrey?','¡Hola Cami! Te mandamos por mensaje el tiempo exacto para tu ciudad y el seguimiento.'],
+ ['España','lu.madrid','L','¿Hacéis envíos a Madrid?','¡Hola Lu! Sí, claro. Os escribimos por privado con todos los detalles.'],
+ ['Argentina','fede.gym','F','¿Hasta qué hora abren los sábados?','¡Hola Fede! Te pasamos por privado los horarios de esta semana.'],
+ ['Colombia','nico.futbol','N','¿Es igual a la de la foto?','¡Sí, Nico! Te mandamos por privado fotos reales para que la veas bien.']
+];
+const cmBody=$('#cmBody'), cmC=$('#cmCountry'), cmD=$('#cmDots'); let ccv=0, cmTimers=[];
+cmD.innerHTML=CONV.map((c,i)=>'<button class="dot" data-i="'+i+'" aria-label="Conversación de '+esc(c[0])+'"></button>').join('');
+const cdots=$$('#cmDots .dot');
+function showConv(i){
+  cmTimers.forEach(clearTimeout);cmTimers=[];ccv=i;const c=CONV[i];
+  cdots.forEach((d,k)=>d.classList.toggle('on',k===i));
+  cmC.textContent='Ejemplo · '+c[0];
+  cmBody.innerHTML='<div class="msg q"><span class="av u">'+esc(c[2])+'</span><div><div class="bub"><span class="who">@'+esc(c[1])+'</span>'+esc(c[3])+'</div><span class="meta">hace 2 min</span></div></div>'
+    +'<div class="msg rep t"><span class="av">TM</span><div class="typing" aria-label="Escribiendo"><i></i><i></i><i></i></div></div>';
+  const q=cmBody.querySelector('.q'), t=cmBody.querySelector('.t');
+  const step=(ms,fn)=>cmTimers.push(setTimeout(fn,RM?0:ms));
+  step(80,()=>q.classList.add('in'));
+  step(900,()=>t.classList.add('in'));
+  step(2300,()=>{t.outerHTML='<div class="msg rep a"><span class="av">TM</span><div><div class="bub"><span class="who">Tu marca<em>Autor</em></span>'+esc(c[4])+'</div><span class="meta">Respondido al instante</span></div></div>';
+    const a=cmBody.querySelector('.a');requestAnimationFrame(()=>a.classList.add('in'))});
+}
+showConv(0);
+let cmT=every(6500,()=>showConv((ccv+1)%CONV.length));
+cdots.forEach(d=>d.addEventListener('click',()=>{showConv(+d.dataset.i);if(cmT){clearInterval(cmT);cmT=every(8000,()=>showConv((ccv+1)%CONV.length))}}));
+
+
+/* ---------- contacto ---------- */
+const send=$('#send'), ferr=$('#ferr');
+function waMsg(){const v=id=>$(id).value.trim();
+  let m='Hola ITCOM! Soy '+(v('#fn')||'…')+' de '+(v('#fb')||'…')+'.\nMe interesa que manejen las redes de mi negocio.';
+  if(v('#fi')) m+='\nInstagram: '+v('#fi');
+  if(v('#fm')) m+='\n'+v('#fm');
+  return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)}
+function upd(){send.href=waMsg()}
+$$('#cform input,#cform textarea').forEach(el=>el.addEventListener('input',()=>{upd();ferr.textContent=''}));
+upd();
+send.addEventListener('click',e=>{if(!$('#fn').value.trim()||!$('#fb').value.trim()){e.preventDefault();ferr.textContent='Completá tu nombre y el de tu negocio.';(!$('#fn').value.trim()?$('#fn'):$('#fb')).focus()}});
+$('#cform').addEventListener('submit',e=>e.preventDefault());
+
+/* ---------- aparecer al scrollear + barras + contadores ---------- */
+function inView(el){const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0}
+function countUp(el){const n=+el.dataset.n,pre=el.dataset.pre||'',suf=el.dataset.suf||'';if(RM){return}const t0=performance.now();
+  (function f(t){const p=Math.min(1,(t-t0)/1200),e=1-Math.pow(1-p,3);el.textContent=pre+Math.round(n*e)+suf;if(p<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const t=en.target;t.classList.add('in');
+  t.querySelectorAll('.tr i').forEach(i=>i.style.width=i.dataset.w+'%');t.querySelectorAll('.kpis [data-n]').forEach(countUp);io.unobserve(t)}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));
+renderWorks('all');
+}
+</script>
+</body>
+</html>
