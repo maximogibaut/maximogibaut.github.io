@@ -71,6 +71,11 @@ h1,h2,h3,.disp{font-family:Montserrat,Inter,sans-serif;line-height:1.05;letter-s
 .links a{font:600 .92rem/1 Inter,sans-serif;color:#e9e1da;opacity:.85;transition:.2s}
 .links a:hover{opacity:1;color:var(--or2)}
 .nav .btn{min-height:44px;padding:10px 20px}
+.nav-r{display:flex;align-items:center;gap:12px}
+.lang{display:flex;align-items:center;gap:2px;min-height:44px;padding:3px;border-radius:999px;border:1.5px solid var(--line2)}
+.lang span{padding:9px 11px;border-radius:999px;font:800 .78rem/1 Montserrat,sans-serif;color:var(--mut);transition:.2s}
+.lang span.on{background:#fff;color:#141110}
+.lang:hover{border-color:var(--or)}
 .burger{display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line2);place-items:center}
 .burger span{display:block;width:18px;height:2px;background:#fff;border-radius:2px;box-shadow:0 6px 0 #fff,0 -6px 0 #fff}
 .mmenu{display:none}
@@ -352,26 +357,29 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   <div class="wrap nav-in">
     <a href="#inicio" class="logo" aria-label="ITCOM, inicio">
       <span class="mk"><b>ITCOM</b><i></i></span>
-      <span class="tg">Agencia de<br>comunicación</span>
+      <span class="tg" data-i18n="tg">Agencia de<br>comunicación</span>
     </a>
     <nav class="links" aria-label="Secciones">
-      <a href="#redes">Servicio</a>
-      <a href="#comunidad">Comunidad</a>
-      <a href="#trabajos">Trabajos</a>
-      <a href="#resultados">Resultados</a>
-      <a href="#equipo">Equipo</a>
+      <a href="#redes" data-i18n="n1">Servicio</a>
+      <a href="#comunidad" data-i18n="n2">Comunidad</a>
+      <a href="#trabajos" data-i18n="n3">Trabajos</a>
+      <a href="#resultados" data-i18n="n4">Resultados</a>
+      <a href="#equipo" data-i18n="n5">Equipo</a>
     </nav>
-    <a href="#contacto" class="btn btn-or">Hablemos</a>
-    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+    <div class="nav-r">
+      <button class="lang" id="lang" aria-label="Cambiar idioma / Change language"><span data-l="es">ES</span><span data-l="en">EN</span></button>
+      <a href="#contacto" class="btn btn-or" data-i18n="talk">Hablemos</a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+    </div>
   </div>
 </header>
 <nav class="mmenu" id="mmenu" aria-label="Menú">
-  <a href="#redes">Servicio</a>
-  <a href="#comunidad">Comunidad</a>
-  <a href="#trabajos">Trabajos</a>
-  <a href="#resultados">Resultados</a>
-  <a href="#equipo">Equipo</a>
-  <a href="#contacto" class="btn btn-or">Hablemos</a>
+  <a href="#redes" data-i18n="n1">Servicio</a>
+  <a href="#comunidad" data-i18n="n2">Comunidad</a>
+  <a href="#trabajos" data-i18n="n3">Trabajos</a>
+  <a href="#resultados" data-i18n="n4">Resultados</a>
+  <a href="#equipo" data-i18n="n5">Equipo</a>
+  <a href="#contacto" class="btn btn-or" data-i18n="talk">Hablemos</a>
 </nav>
 
 <!-- HERO -->
@@ -384,32 +392,32 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   <div class="hshade" aria-hidden="true"></div>
   <div class="wrap hgrid">
     <div>
-      <p class="kick">Community management · Dirección creativa</p>
-      <h1>Sin una buena red social, tu negocio
+      <p class="kick" data-i18n="kick0">Community management · Dirección creativa</p>
+      <h1><span data-i18n="h1">Sin una buena red social, tu negocio</span>
         <span class="rot"><span class="hl" id="rotw"><span>no existe.</span></span></span>
       </h1>
-      <p class="lead">En ITCOM hacemos que tu marca se vea, armamos comunidad y le respondemos a cada comentario y mensaje. Vos te ocupás de vender; nosotros, de que te elijan.</p>
+      <p class="lead" data-i18n="lead">En ITCOM hacemos que tu marca se vea, armamos comunidad y le respondemos a cada comentario y mensaje. Vos te ocupás de vender; nosotros, de que te elijan.</p>
       <div class="ctas">
-        <a href="#contacto" class="btn btn-or">Quiero que manejen mis redes →</a>
-        <a href="#trabajos" class="btn btn-gh">Ver trabajos</a>
+        <a href="#contacto" class="btn btn-or" data-i18n="cta">Quiero que manejen mis redes →</a>
+        <a href="#trabajos" class="btn btn-gh" data-i18n="seework">Ver trabajos</a>
       </div>
       <div class="tick" aria-live="polite">
-        <small>Lo que ya hicimos en redes</small>
+        <small data-i18n="tickl">Lo que ya hicimos en redes</small>
         <div class="tk" id="tk"><b>8M</b><span>vistas en un solo video</span></div>
         <i class="tbar" id="tbar"></i>
       </div>
     </div>
     <div class="deck" id="deck" aria-label="Piezas de ITCOM">
-      <span class="chip c1"><i></i>Dirección creativa</span>
-      <span class="chip c2"><i></i>+1,4M vistas con marcas</span>
-      <span class="dlab">Piezas de ejemplo</span>
+      <span class="chip c1"><i></i><span data-i18n="chip1">Dirección creativa</span></span>
+      <span class="chip c2"><i></i><span data-i18n="chip2">+1,4M vistas con marcas</span></span>
+      <span class="dlab" data-i18n="dlab">Piezas de ejemplo</span>
     </div>
   </div>
 </section>
 
 <!-- MARCAS -->
 <div class="strip">
-  <p>Marcas y equipos con los que trabajamos</p>
+  <p data-i18n="strip">Marcas y equipos con los que trabajamos</p>
   <div class="mq"><div class="mq-t" id="brands"></div></div>
 </div>
 
@@ -417,21 +425,21 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
 <section class="band" id="redes">
   <div class="wrap redes">
     <div>
-      <p class="kick rv">Servicio</p>
-      <h2 class="h2 rv">Tus redes, <em>de la mano de ITCOM</em></h2>
-      <p class="sub rv">Hacemos que te vean, armamos comunidad y le respondemos a cada persona. Vos atendés tu negocio.</p>
+      <p class="kick rv" data-i18n="k1">Servicio</p>
+      <h2 class="h2 rv" data-i18n="h2a">Tus redes, <em>de la mano de ITCOM</em></h2>
+      <p class="sub rv" data-i18n="s1">Hacemos que te vean, armamos comunidad y le respondemos a cada persona. Vos atendés tu negocio.</p>
       <ul class="incl rv">
-        <li><i>✓</i><b>Visibilidad</b></li>
-        <li><i>✓</i><b>Comunidad</b></li>
-        <li><i>✓</i><b>Respuesta a comentarios y mensajes</b></li>
-        <li><i>✓</i><b>Reels y TikToks</b></li>
-        <li><i>✓</i><b>Dirección creativa</b></li>
-        <li><i>✓</i><b>Informe mensual</b></li>
+        <li><i>✓</i><b data-i18n="i1">Visibilidad</b></li>
+        <li><i>✓</i><b data-i18n="i2">Comunidad</b></li>
+        <li><i>✓</i><b data-i18n="i3">Respuesta a comentarios y mensajes</b></li>
+        <li><i>✓</i><b data-i18n="i4">Reels y TikToks</b></li>
+        <li><i>✓</i><b data-i18n="i5">Dirección creativa</b></li>
+        <li><i>✓</i><b data-i18n="i6">Informe mensual</b></li>
       </ul>
-      <a href="#contacto" class="btn btn-or rv">Quiero que manejen mis redes →</a>
+      <a href="#contacto" class="btn btn-or rv" data-i18n="cta">Quiero que manejen mis redes →</a>
     </div>
     <div class="steps rv" id="steps">
-      <h3>Cómo trabajamos</h3>
+      <h3 data-i18n="how">Cómo trabajamos</h3>
     </div>
   </div>
 </section>
@@ -440,18 +448,18 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
 <section class="band h6" id="comunidad">
   <div class="wrap h6grid">
     <div>
-      <p class="kick rv">Comunidad</p>
-      <h2 class="h2 rv">Le respondemos <em>a cada persona</em></h2>
-      <p class="sub rv">Quien pregunta está a punto de comprar. Contestamos comentarios y mensajes rápido, con el tono de tu marca y la forma de hablar de cada país.</p>
+      <p class="kick rv" data-i18n="k2">Comunidad</p>
+      <h2 class="h2 rv" data-i18n="h2b">Le respondemos <em>a cada persona</em></h2>
+      <p class="sub rv" data-i18n="s2">Quien pregunta está a punto de comprar. Contestamos comentarios y mensajes rápido, con el tono de tu marca y la forma de hablar de cada país.</p>
       <ol class="gains">
-        <li class="rv"><b>01</b><div><strong>Con el tono de tu marca</strong><span>Cada respuesta suena a vos, no a un bot.</span></div></li>
-        <li class="rv"><b>02</b><div><strong>En el idioma de cada país</strong><span>Argentina, México o España: hablamos como tu cliente.</span></div></li>
-        <li class="rv"><b>03</b><div><strong>Dudas que terminan en ventas</strong><span>Talles, envíos, precios: nadie se queda sin respuesta.</span></div></li>
-        <li class="rv"><b>04</b><div><strong>Una comunidad que participa</strong><span>Encuestas, sorteos y contenido de tus propios clientes.</span></div></li>
+        <li class="rv"><b>01</b><div data-i18n="g1"><strong>Con el tono de tu marca</strong><span>Cada respuesta suena a vos, no a un bot.</span></div></li>
+        <li class="rv"><b>02</b><div data-i18n="g2"><strong>En el idioma de cada país</strong><span>Argentina, México o España: hablamos como tu cliente.</span></div></li>
+        <li class="rv"><b>03</b><div data-i18n="g3"><strong>Dudas que terminan en ventas</strong><span>Talles, envíos, precios: nadie se queda sin respuesta.</span></div></li>
+        <li class="rv"><b>04</b><div data-i18n="g4"><strong>Una comunidad que participa</strong><span>Encuestas, sorteos y contenido de tus propios clientes.</span></div></li>
       </ol>
     </div>
     <div class="cm rv" aria-live="polite">
-      <div class="cm-top"><span class="av">TM</span><div><b>Tu marca</b><small>Comentarios del post</small></div><span class="tagx">Ejemplo</span></div>
+      <div class="cm-top"><span class="av">TM</span><div><b data-i18n="yb">Tu marca</b><small data-i18n="pc">Comentarios del post</small></div><span class="tagx" data-i18n="ex">Ejemplo</span></div>
       <div class="cm-body" id="cmBody"></div>
       <div class="cm-foot"><span id="cmCountry"></span><div class="dots" id="cmDots" role="group" aria-label="Elegir conversación"></div></div>
     </div>
@@ -462,13 +470,13 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
 <section class="band" id="trabajos" style="background:var(--s1)">
   <div class="wrap whead">
     <div>
-      <p class="kick rv">Trabajos</p>
-      <h2 class="h2 rv">Piezas que <em>frenan el scroll</em></h2>
-      <p class="sub rv">Piezas de ejemplo de dirección creativa y diseño de ITCOM, para distintos rubros. Tocá una para verla grande.</p>
+      <p class="kick rv" data-i18n="k3">Trabajos</p>
+      <h2 class="h2 rv" data-i18n="h2c">Piezas que <em>frenan el scroll</em></h2>
+      <p class="sub rv" data-i18n="s3">Piezas de ejemplo de dirección creativa y diseño de ITCOM, para distintos rubros. Tocá una para verla grande.</p>
     </div>
     <div class="filters rv" id="filters" role="group" aria-label="Filtrar trabajos">
-      <button class="fb on" data-f="all">Todos</button>
-      <button class="fb" data-f="neg">Marcas</button>
+      <button class="fb on" data-f="all" data-i18n="fall">Todos</button>
+      <button class="fb" data-f="neg" data-i18n="fneg">Marcas</button>
       <button class="fb" data-f="itc">ITCOM</button>
     </div>
   </div>
@@ -484,17 +492,17 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
 <section class="band res" id="resultados">
   <div class="bgfix" aria-hidden="true"></div>
   <div class="wrap">
-    <p class="kick rv">Resultados</p>
-    <h2 class="h2 rv">Números reales, <em>no promesas</em></h2>
-    <p class="sub rv">Lo que logró Máximo Gibaut, fundador de ITCOM, con contenido propio y con marcas. Esa misma forma de trabajar es la que ponemos en tus redes.</p>
+    <p class="kick rv" data-i18n="k4">Resultados</p>
+    <h2 class="h2 rv" data-i18n="h2d">Números reales, <em>no promesas</em></h2>
+    <p class="sub rv" data-i18n="s4">Lo que logró Máximo Gibaut, fundador de ITCOM, con contenido propio y con marcas. Esa misma forma de trabajar es la que ponemos en tus redes.</p>
     <div class="rgrid">
       <div class="panel rv">
         <div class="big" id="big" aria-live="polite"><div class="v"></div><div class="c"></div><div class="s"></div></div>
         <div class="dots" id="bigdots" role="group" aria-label="Elegir dato"></div>
       </div>
       <div class="panel rv">
-        <h3>Vistas en videos con marcas</h3>
-        <small>+1,4M en total</small>
+        <h3 data-i18n="bvt">Vistas en videos con marcas</h3>
+        <small data-i18n="btot">+1,4M en total</small>
         <div class="bars" id="bars"></div>
       </div>
     </div>
@@ -502,13 +510,13 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
     <div class="panel case rv">
       <div class="lg"><img src="assets/logos/farenvehn.webp" alt="Farenvehn"></div>
       <div>
-        <h3>Caso Farenvehn: el contenido del club se volvió viral</h3>
-        <p>Junio 2025 a febrero 2026 · Instagram y TikTok. Videos creados y editados de cero, colaboraciones con Redragon y Riot Games e iniciativas para la comunidad de Valorant.</p>
+        <h3 data-i18n="ch">Caso Farenvehn: el contenido del club se volvió viral</h3>
+        <p data-i18n="cp">Junio 2025 a febrero 2026 · Instagram y TikTok. Videos creados y editados de cero, colaboraciones con Redragon y Riot Games e iniciativas para la comunidad de Valorant.</p>
       </div>
       <div class="kpis">
-        <div><b data-n="1" data-suf="M">1M</b><span>vistas por mes</span></div>
+        <div><b data-n="1" data-suf="M">1M</b><span data-i18n="kp1">vistas por mes</span></div>
         <div><b data-n="40" data-pre="+" data-suf="K">+40K</b><span>likes</span></div>
-        <div><b data-n="4">4</b><span>videos virales</span></div>
+        <div><b data-n="4">4</b><span data-i18n="kp3">videos virales</span></div>
       </div>
     </div>
   </div>
@@ -519,17 +527,17 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   <div class="wrap team">
     <div class="ph rv">
       <div class="ring"><img src="assets/maximo.webp" alt="Máximo Gibaut, fundador de ITCOM"></div>
-      <span class="chip c1"><i></i>8M vistas en un video</span>
-      <span class="chip c2"><i></i>17K seguidores</span>
+      <span class="chip c1"><i></i><span data-i18n="tc1">8M vistas en un video</span></span>
+      <span class="chip c2"><i></i><span data-i18n="tc2">17K seguidores</span></span>
     </div>
     <div>
-      <p class="kick rv">Quién está detrás</p>
-      <h2 class="h2 rv">Máximo Gibaut<small>Fundador de ITCOM y director creativo</small></h2>
-      <p class="sub rv">Creador de contenido, editor de video y community manager. Trabajó con clubes de esports y con marcas como Redragon, Riot Games, PlatinoGear, Esportunity y Temu. Estudia Comunicación Digital e Interactiva en UADE.</p>
-      <div class="tags rv">
+      <p class="kick rv" data-i18n="k5">Quién está detrás</p>
+      <h2 class="h2 rv">Máximo Gibaut<small data-i18n="role">Fundador de ITCOM y director creativo</small></h2>
+      <p class="sub rv" data-i18n="s5">Creador de contenido, editor de video y community manager. Trabajó con clubes de esports y con marcas como Redragon, Riot Games, PlatinoGear, Esportunity y Temu. Estudia Comunicación Digital e Interactiva en UADE.</p>
+      <div class="tags rv" data-i18n="tags">
         <span>Video vertical</span><span>Estrategia de redes</span><span>Community management</span><span>Colaboraciones con marcas</span><span>Piezas gráficas</span><span>Guion</span><span>Contenido en vivo</span>
       </div>
-      <div class="tools rv"><small>Herramientas</small>
+      <div class="tools rv"><small data-i18n="tools">Herramientas</small>
         <img src="assets/logos/premiere.webp" alt="Premiere" title="Premiere">
         <img src="assets/logos/capcut.webp" alt="CapCut" title="CapCut">
         <img src="assets/logos/canva.webp" alt="Canva" title="Canva">
@@ -546,36 +554,36 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   <div class="bgfix" aria-hidden="true"></div>
   <div class="wrap cgrid">
     <div>
-      <p class="kick rv">Contacto</p>
-      <h2 class="h2 rv">Hablemos de <em>tu marca</em></h2>
-      <p class="sub rv">Contanos qué hace tu negocio y qué necesitás. Te respondemos con una propuesta a medida, sin compromiso.</p>
+      <p class="kick rv" data-i18n="k6">Contacto</p>
+      <h2 class="h2 rv" data-i18n="h2e">Hablemos de <em>tu marca</em></h2>
+      <p class="sub rv" data-i18n="s6">Contanos qué hace tu negocio y qué necesitás. Te respondemos con una propuesta a medida, sin compromiso.</p>
       <div class="chan rv">
-        <a href="https://wa.me/5491172535215?text=Hola%20ITCOM!%20Quiero%20info%20sobre%20sus%20servicios" target="_blank" rel="noopener"><i style="background:#25d366">✆</i><div><b>WhatsApp</b><span>+54 9 11 7253-5215</span></div></a>
+        <a data-wa href="https://wa.me/5491172535215?text=Hola%20ITCOM!%20Quiero%20info%20sobre%20sus%20servicios" target="_blank" rel="noopener"><i style="background:#25d366">✆</i><div><b>WhatsApp</b><span>+54 9 11 7253-5215</span></div></a>
         <a href="mailto:maximo.gibaut@gmail.com"><i style="background:var(--or)">✉</i><div><b>Email</b><span>maximo.gibaut@gmail.com</span></div></a>
       </div>
     </div>
     <form class="form rv" id="cform" novalidate>
-      <h3>Contanos tu proyecto</h3>
-      <div class="fld"><label for="fn">Nombre</label><input id="fn" placeholder="Tu nombre" autocomplete="name"></div>
-      <div class="fld"><label for="fb">Negocio</label><input id="fb" placeholder="Nombre de tu negocio"></div>
-      <div class="fld"><label for="fi">Instagram del negocio (opcional)</label><input id="fi" placeholder="@tunegocio"></div>
-      <div class="fld"><label for="fm">Mensaje</label><textarea id="fm" placeholder="Contanos un poco qué buscás…"></textarea></div>
-      <a class="btn btn-or" id="send" href="https://wa.me/5491172535215" target="_blank" rel="noopener">Enviar por WhatsApp →</a>
+      <h3 data-i18n="fh">Contanos tu proyecto</h3>
+      <div class="fld"><label for="fn" data-i18n="lfn">Nombre</label><input id="fn" data-ph placeholder="Tu nombre" autocomplete="name"></div>
+      <div class="fld"><label for="fb" data-i18n="lfb">Negocio</label><input id="fb" data-ph placeholder="Nombre de tu negocio"></div>
+      <div class="fld"><label for="fi" data-i18n="lfi">Instagram del negocio (opcional)</label><input id="fi" data-ph placeholder="@tunegocio"></div>
+      <div class="fld"><label for="fm" data-i18n="lfm">Mensaje</label><textarea id="fm" data-ph placeholder="Contanos un poco qué buscás…"></textarea></div>
+      <a class="btn btn-or" id="send" href="https://wa.me/5491172535215" target="_blank" rel="noopener" data-i18n="send">Enviar por WhatsApp →</a>
       <p class="ferr" id="ferr" aria-live="polite"></p>
-      <p class="fnote">Se abre WhatsApp con tu mensaje listo para mandar.</p>
+      <p class="fnote" data-i18n="fnote">Se abre WhatsApp con tu mensaje listo para mandar.</p>
     </form>
   </div>
 </section>
 
 <footer>
   <div class="wrap fin">
-    <a href="#inicio" class="logo" aria-label="ITCOM"><span class="mk"><b>ITCOM</b><i></i></span><span class="tg">Agencia de<br>comunicación</span></a>
-    <p>© <span id="yr">2026</span> ITCOM · Agencia de comunicación · Buenos Aires</p>
-    <div class="flinks"><a href="#redes">Servicio</a><a href="#comunidad">Comunidad</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a></div>
+    <a href="#inicio" class="logo" aria-label="ITCOM"><span class="mk"><b>ITCOM</b><i></i></span><span class="tg" data-i18n="tg">Agencia de<br>comunicación</span></a>
+    <p>© <span id="yr">2026</span> <span data-i18n="foot">ITCOM · Agencia de comunicación · Buenos Aires</span></p>
+    <div class="flinks"><a href="#redes" data-i18n="n1">Servicio</a><a href="#comunidad" data-i18n="n2">Comunidad</a><a href="#trabajos" data-i18n="n3">Trabajos</a><a href="#contacto" data-i18n="k6">Contacto</a></div>
   </div>
 </footer>
 
-<a class="wa" href="https://wa.me/5491172535215?text=Hola%20ITCOM!%20Quiero%20info%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.7-.85-2-.95-.26-.1-.45-.15-.64.15-.19.29-.73.94-.9 1.13-.16.19-.33.21-.62.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.5.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.08-.15-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49l-.55-.01c-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38s1.02 2.76 1.17 2.95c.15.19 2.01 3.07 4.87 4.31.68.29 1.21.47 1.62.6.68.22 1.3.19 1.79.11.55-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34zM12 2a10 10 0 00-8.6 15.06L2 22l5.05-1.32A10 10 0 1012 2z"/></svg></a>
+<a class="wa" data-wa href="https://wa.me/5491172535215?text=Hola%20ITCOM!%20Quiero%20info%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.7-.85-2-.95-.26-.1-.45-.15-.64.15-.19.29-.73.94-.9 1.13-.16.19-.33.21-.62.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.5.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.08-.15-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49l-.55-.01c-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38s1.02 2.76 1.17 2.95c.15.19 2.01 3.07 4.87 4.31.68.29 1.21.47 1.62.6.68.22 1.3.19 1.79.11.55-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34zM12 2a10 10 0 00-8.6 15.06L2 22l5.05-1.32A10 10 0 1012 2z"/></svg></a>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Trabajo ampliado">
   <button class="x" id="lbx" aria-label="Cerrar">✕</button>
@@ -594,28 +602,103 @@ const A=p=>(window.__IMG&&window.__IMG[p])||p;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function every(ms,fn){ if(RM) return null; return setInterval(fn,ms); }
 
-/* ---------- datos ---------- */
-const WORDS=['no existe.','no vende.','no se ve.','no crece.'];
-const TICK=[['8M','vistas en un solo video'],['+1,4M','vistas en videos con marcas'],['1M','vistas por mes para un club de esports'],['17K','seguidores, desde cero']];
+/* ---------- textos en inglés (el español sale del HTML) ---------- */
+const EN={
+ tg:'Communication<br>agency',n1:'Service',n2:'Community',n3:'Work',n4:'Results',n5:'Team',talk:"Let's talk",
+ kick0:'Community management · Creative direction',
+ h1:'Without strong social media, your business',
+ lead:'At ITCOM we make your brand visible, build community and reply to every comment and message. You focus on selling; we make sure people choose you.',
+ cta:'I want you to run my socials →',seework:'See our work',tickl:"What we've already done on social media",
+ chip1:'Creative direction',chip2:'+1.4M views with brands',dlab:'Sample pieces',strip:"Brands and teams we've worked with",
+ k1:'Service',h2a:"Your socials, <em>in ITCOM's hands</em>",s1:'We make you visible, build community and reply to every person. You run your business.',
+ i1:'Visibility',i2:'Community',i3:'Replies to comments and DMs',i4:'Reels and TikToks',i5:'Creative direction',i6:'Monthly report',how:'How we work',
+ k2:'Community',h2b:'We reply <em>to every single person</em>',
+ s2:"Whoever asks is about to buy. We answer comments and messages fast, in your brand's tone and the way each country speaks.",
+ g1:"<strong>In your brand's tone</strong><span>Every reply sounds like you, not like a bot.</span>",
+ g2:"<strong>In each country's own Spanish</strong><span>Argentina, Mexico or Spain: we talk like your customer.</span>",
+ g3:'<strong>Questions that turn into sales</strong><span>Sizes, shipping, prices: nobody is left without an answer.</span>',
+ g4:'<strong>A community that takes part</strong><span>Polls, giveaways and content from your own customers.</span>',
+ yb:'Your brand',pc:'Post comments',ex:'Example',
+ k3:'Work',h2c:'Pieces that <em>stop the scroll</em>',s3:"Sample pieces of ITCOM's creative direction and design for different industries. Tap one to see it bigger.",
+ fall:'All',fneg:'Brands',
+ k4:'Results',h2d:'Real numbers, <em>not promises</em>',
+ s4:"What Máximo Gibaut, ITCOM's founder, achieved with his own content and with brands. That same way of working is what we bring to your socials.",
+ bvt:'Views on brand videos',btot:'+1.4M in total',ch:"Farenvehn case: the club's content went viral",
+ cp:'June 2025 to February 2026 · Instagram and TikTok. Videos created and edited from scratch, collaborations with Redragon and Riot Games, and initiatives for the Valorant community.',
+ kp1:'views per month',kp3:'viral videos',tc1:'8M views on one video',tc2:'17K followers',
+ k5:"Who's behind it",role:'ITCOM founder and creative director',
+ s5:'Content creator, video editor and community manager. He has worked with esports clubs and with brands like Redragon, Riot Games, PlatinoGear, Esportunity and Temu. He studies Digital and Interactive Communication at UADE, Buenos Aires.',
+ tags:'<span>Vertical video</span><span>Social media strategy</span><span>Community management</span><span>Brand collaborations</span><span>Graphic design</span><span>Scriptwriting</span><span>Live content</span>',
+ tools:'Tools',k6:'Contact',h2e:"Let's talk about <em>your brand</em>",
+ s6:"Tell us what your business does and what you need. We'll get back to you with a tailored proposal, no strings attached.",
+ fh:'Tell us about your project',lfn:'Name',lfb:'Business',lfi:'Business Instagram (optional)',lfm:'Message',
+ send:'Send via WhatsApp →',fnote:'WhatsApp opens with your message ready to send.',foot:'ITCOM · Communication agency · Buenos Aires'
+};
+const PH_EN={fn:'Your name',fb:'Your business name',fi:'@yourbusiness',fm:"Tell us a bit about what you're looking for…"};
+
+/* ---------- datos por idioma ---------- */
+const D={
+ es:{title:'ITCOM · Agencia de comunicación',
+  words:['no existe.','no vende.','no se ve.','no crece.'],
+  tick:[['8M','vistas en un solo video'],['+1,4M','vistas en videos con marcas'],['1M','vistas por mes para un club de esports'],['17K','seguidores, desde cero']],
+  steps:[['Diagnóstico','Analizamos tu cuenta y tu competencia.'],['Plan','Armamos el calendario del mes.'],['Producción','Guiones, diseño y edición con tu estilo.'],['Publicación','Publicamos y respondemos a tu comunidad.'],['Medición','Vemos qué funcionó y ajustamos.']],
+  big:[['8M','vistas en su video más visto','TikTok @tatodin'],['+11M','vistas entre sus 5 videos más vistos','TikTok @tatodin'],['1M','vistas por mes para Farenvehn','Instagram y TikTok · 2025–2026'],['+1,4M','vistas en videos con marcas','Farenvehn, PlatinoGear, Esportunity, Redragon y Temu'],['1,1M','visualizaciones en 60 días','TikTok · +99,9% contra los 60 días anteriores'],['17K','seguidores en su cuenta personal','TikTok @tatodin'],['+40K','likes en el contenido de Farenvehn','Instagram y TikTok']],
+  sub:{club:'Club de esports',riot:'Con Farenvehn',colab:'Colaboración',team:'Equipo de esports'},
+  piece:'Pieza de ejemplo',ago:'hace 2 min',author:'Autor',replied:'Respondido al instante',typing:'Escribiendo',cex:'Ejemplo · ',yb:'Tu marca',
+  conv:'Conversación de ',err:'Completá tu nombre y el de tu negocio.',wa:'Hola ITCOM! Quiero info sobre sus servicios',
+  msg:(n,b)=>'Hola ITCOM! Soy '+n+' de '+b+'.\nMe interesa que manejen las redes de mi negocio.'},
+ en:{title:'ITCOM · Communication agency',
+  words:["doesn't exist.","doesn't sell.","isn't seen.","doesn't grow."],
+  tick:[['8M','views on a single video'],['+1.4M','views on brand videos'],['1M','monthly views for an esports club'],['17K','followers, from scratch']],
+  steps:[['Diagnosis','We analyze your account and your competitors.'],['Plan',"We put together the month's calendar."],['Production','Scripts, design and editing in your style.'],['Publishing','We post and reply to your community.'],['Measurement','We check what worked and adjust.']],
+  big:[['8M','views on his most-watched video','TikTok @tatodin'],['+11M','views across his top 5 videos','TikTok @tatodin'],['1M','monthly views for Farenvehn','Instagram and TikTok · 2025–2026'],['+1.4M','views on brand videos','Farenvehn, PlatinoGear, Esportunity, Redragon and Temu'],['1.1M','views in 60 days','TikTok · +99.9% vs. the previous 60 days'],['17K','followers on his personal account','TikTok @tatodin'],['+40K','likes on Farenvehn content','Instagram and TikTok']],
+  sub:{club:'Esports club',riot:'With Farenvehn',colab:'Collaboration',team:'Esports team'},
+  piece:'Sample piece',ago:'2 min ago',author:'Author',replied:'Replied instantly',typing:'Typing',cex:'Example in Spanish · ',yb:'Your brand',
+  conv:'Conversation from ',err:'Please add your name and your business name.',wa:"Hi ITCOM! I'd like info about your services",
+  msg:(n,b)=>"Hi ITCOM! I'm "+n+' from '+b+".\nI'm interested in having you run my business's social media."}
+};
 const DECK=['honest6-camisetas-del-dia','honest6-portugal','honest6-destacadas','resortes-alfredo','kiddo-burger','wakeup-prensa','itcom-red-social'];
-const BRANDS=[['farenvehn.webp','Farenvehn','Club de esports'],['riot.webp','Riot Games','Con Farenvehn'],['redragon.webp','Redragon','Colaboración'],['temu.svg','Temu','Colaboración'],['platinogear.webp','PlatinoGear','Colaboración'],['esportunity.webp','Esportunity','Colaboración'],['oxen.webp','Oxen','Equipo de esports']];
-const STEPS=[['01','Diagnóstico','Analizamos tu cuenta y tu competencia.'],['02','Plan','Armamos el calendario del mes.'],['03','Producción','Guiones, diseño y edición con tu estilo.'],['04','Publicación','Publicamos y respondemos a tu comunidad.'],['05','Medición','Vemos qué funcionó y ajustamos.']];
+const BRANDS=[['farenvehn.webp','Farenvehn','club'],['riot.webp','Riot Games','riot'],['redragon.webp','Redragon','colab'],['temu.svg','Temu','colab'],['platinogear.webp','PlatinoGear','colab'],['esportunity.webp','Esportunity','colab'],['oxen.webp','Oxen','team']];
 const WORKS=[
- ['honest6-camisetas-del-dia',619/1100,'Honest6','Indumentaria · Camisetas del día','neg'],
- ['honest6-destacadas',619/1100,'Honest6','Indumentaria · Nuevo ingreso','neg'],
- ['honest6-portugal',619/1100,'Honest6','Indumentaria · Colección Portugal','neg'],
- ['honest6-nuevo-ingreso',619/1100,'Honest6','Indumentaria · Nuevo ingreso','neg'],
- ['honest6',619/1100,'Honest6','Indumentaria · Historia','neg'],
- ['resortes-alfredo',825/1100,'Resortes Alfredo','Industria · Post educativo','neg'],
- ['wakeup-prensa',619/1100,'WAKE UP!','Gimnasio · Portada de reel','neg'],
- ['kiddo-burger',880/1100,'Hamburguesas Kiddo','Gastronomía · Lanzamiento con sorteo','neg'],
- ['resortes-alfredo-historia',619/1100,'Resortes Alfredo','Industria · Historia','neg'],
- ['itcom-red-social',825/1100,'ITCOM','Marca propia · Post','itc'],
- ['itcom-visibilidad',880/1100,'ITCOM','Marca propia · Post','itc']
+ ['honest6-camisetas-del-dia',619/1100,'Honest6','Indumentaria · Camisetas del día','Apparel · Shirts of the day','neg'],
+ ['honest6-destacadas',619/1100,'Honest6','Indumentaria · Nuevo ingreso','Apparel · New arrivals','neg'],
+ ['honest6-portugal',619/1100,'Honest6','Indumentaria · Colección Portugal','Apparel · Portugal collection','neg'],
+ ['honest6-nuevo-ingreso',619/1100,'Honest6','Indumentaria · Nuevo ingreso','Apparel · New arrivals','neg'],
+ ['honest6',619/1100,'Honest6','Indumentaria · Historia','Apparel · Story','neg'],
+ ['resortes-alfredo',825/1100,'Resortes Alfredo','Industria · Post educativo','Industry · Educational post','neg'],
+ ['wakeup-prensa',619/1100,'WAKE UP!','Gimnasio · Portada de reel','Gym · Reel cover','neg'],
+ ['kiddo-burger',880/1100,'Hamburguesas Kiddo','Gastronomía · Lanzamiento con sorteo','Food · Launch with giveaway','neg'],
+ ['resortes-alfredo-historia',619/1100,'Resortes Alfredo','Industria · Historia','Industry · Story','neg'],
+ ['itcom-red-social',825/1100,'ITCOM','Marca propia · Post','Own brand · Post','itc'],
+ ['itcom-visibilidad',880/1100,'ITCOM','Marca propia · Post','Own brand · Post','itc']
 ];
-const BIG=[['8M','vistas en su video más visto','TikTok @tatodin'],['+11M','vistas entre sus 5 videos más vistos','TikTok @tatodin'],['1M','vistas por mes para Farenvehn','Instagram y TikTok · 2025–2026'],['+1,4M','vistas en videos con marcas','Farenvehn, PlatinoGear, Esportunity, Redragon y Temu'],['1,1M','visualizaciones en 60 días','TikTok · +99,9% contra los 60 días anteriores'],['17K','seguidores en su cuenta personal','TikTok @tatodin'],['+40K','likes en el contenido de Farenvehn','Instagram y TikTok']];
 const BARS=[['Farenvehn',990,'990K'],['PlatinoGear',204,'204K'],['Esportunity',117,'117K'],['Redragon',70,'70K'],['Temu',35,'35K']];
-const THUMBS=[['farenvehn-386k','385,8K','Farenvehn'],['tatodin-297k','296,8K','@tatodin'],['farenvehn-340k','340,2K','Farenvehn'],['platinogear-128k','128,4K','PlatinoGear'],['esportunity-117k','117,3K','Esportunity'],['farenvehn-136k','135,9K','Farenvehn'],['tatodin-191k','191K','@tatodin'],['farenvehn-128k','128,3K','Farenvehn'],['platinogear-54k','54,1K','PlatinoGear'],['redragon','Redragon','Colaboración'],['temu','Temu','Colaboración']];
+const THUMBS=[['farenvehn-386k','385,8K','Farenvehn'],['tatodin-297k','296,8K','@tatodin'],['farenvehn-340k','340,2K','Farenvehn'],['platinogear-128k','128,4K','PlatinoGear'],['esportunity-117k','117,3K','Esportunity'],['farenvehn-136k','135,9K','Farenvehn'],['tatodin-191k','191K','@tatodin'],['farenvehn-128k','128,3K','Farenvehn'],['platinogear-54k','54,1K','PlatinoGear'],['redragon','Redragon','*colab'],['temu','Temu','*colab']];
+const CONV=[
+ ['Argentina','Argentina','martu.fc','M','¿La de Portugal blanca la tienen en talle M?','¡Hola Martu! Sí, te escribimos por privado con los talles que quedan.'],
+ ['México','Mexico','cami.rm','C','¿Cuánto tarda el envío a Monterrey?','¡Hola Cami! Te mandamos por mensaje el tiempo exacto para tu ciudad y el seguimiento.'],
+ ['España','Spain','lu.madrid','L','¿Hacéis envíos a Madrid?','¡Hola Lu! Sí, claro. Os escribimos por privado con todos los detalles.'],
+ ['Argentina','Argentina','fede.gym','F','¿Hasta qué hora abren los sábados?','¡Hola Fede! Te pasamos por privado los horarios de esta semana.'],
+ ['Colombia','Colombia','nico.futbol','N','¿Es igual a la de la foto?','¡Sí, Nico! Te mandamos por privado fotos reales para que la veas bien.']
+];
+
+/* ---------- idioma ---------- */
+let LANG='es';
+try{const q=new URLSearchParams(location.search).get('lang');const sv=localStorage.getItem('itcom-lang');
+  LANG=(q==='en'||q==='es')?q:(sv==='en'||sv==='es')?sv:((navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en')}catch(e){}
+const L=()=>D[LANG];
+const num=v=>LANG==='en'?v.replace(',','.'):v;
+const I18N=$$('[data-i18n]'), ES=new Map(); I18N.forEach(n=>ES.set(n,n.innerHTML));
+const PHS=$$('[data-ph]'); PHS.forEach(n=>{n.dataset.phes=n.placeholder});
+function applyLang(){
+  document.documentElement.lang=LANG; document.title=L().title;
+  I18N.forEach(n=>{const k=n.dataset.i18n;n.innerHTML=(LANG==='en'&&EN[k]!=null)?EN[k]:ES.get(n)});
+  PHS.forEach(n=>{n.placeholder=LANG==='en'?PH_EN[n.id]:n.dataset.phes});
+  $$('#lang span').forEach(x=>x.classList.toggle('on',x.dataset.l===LANG));
+  $$('a[data-wa]').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(L().wa)});
+  try{localStorage.setItem('itcom-lang',LANG)}catch(e){}
+}
+applyLang();
 
 /* ---------- nav ---------- */
 const nav=$('#nav'), mm=$('#mmenu'), bg=$('#burger');
@@ -631,24 +714,26 @@ every(6500,()=>{slides[hs].classList.remove('on');hs=(hs+1)%slides.length;slides
 
 /* ---------- hero: palabra que rota ---------- */
 const rw=$('#rotw'); let wi=0;
+function setWord(){rw.firstChild.textContent=L().words[wi%L().words.length]}
 every(2600,()=>{
   rw.classList.add('out');
-  setTimeout(()=>{wi=(wi+1)%WORDS.length;rw.firstChild.textContent=WORDS[wi];rw.classList.remove('out');rw.classList.add('pre');
+  setTimeout(()=>{wi=(wi+1)%L().words.length;setWord();rw.classList.remove('out');rw.classList.add('pre');
     void rw.offsetWidth;rw.classList.remove('pre')},450);
 });
 
 /* ---------- hero: datos que rotan ---------- */
 const tk=$('#tk'), tb=$('#tbar'); let ti=0;
+function setTick(){const t=L().tick[ti%L().tick.length];tk.children[0].textContent=t[0];tk.children[1].textContent=t[1]}
 function runBar(el,ms){el.classList.remove('run');el.style.setProperty('--dur',ms+'ms');void el.offsetWidth;el.classList.add('run')}
 if(!RM) runBar(tb,3200);
 every(3200,()=>{
   tk.classList.add('fade');
-  setTimeout(()=>{ti=(ti+1)%TICK.length;tk.children[0].textContent=TICK[ti][0];tk.children[1].textContent=TICK[ti][1];tk.classList.remove('fade');runBar(tb,3200)},350);
+  setTimeout(()=>{ti=(ti+1)%L().tick.length;setTick();tk.classList.remove('fade');runBar(tb,3200)},350);
 });
 
 /* ---------- hero: mazo de piezas ---------- */
 const deck=$('#deck');
-DECK.forEach((n,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML='<img src="'+A('assets/work/'+n+'.webp')+'" alt="">';deck.appendChild(d)});
+DECK.forEach(n=>{const d=document.createElement('div');d.className='card';d.innerHTML='<img src="'+A('assets/work/'+n+'.webp')+'" alt="">';deck.appendChild(d)});
 const cards=$$('#deck .card'); let di=0;
 function placeDeck(){cards.forEach((c,i)=>{const p=(i-di+cards.length)%cards.length;c.className='card p'+Math.min(p,3)})}
 placeDeck();
@@ -656,25 +741,26 @@ every(2800,()=>{di=(di+1)%cards.length;placeDeck()});
 deck.addEventListener('click',()=>{di=(di+1)%cards.length;placeDeck()});
 
 /* ---------- marcas ---------- */
-const bh=BRANDS.map(b=>'<div class="brand"><img src="'+A('assets/logos/'+b[0])+'" alt=""><div><b>'+esc(b[1])+'</b><span>'+esc(b[2])+'</span></div></div>').join('');
-$('#brands').innerHTML=bh+bh;
+function renderBrands(){const bh=BRANDS.map(b=>'<div class="brand"><img src="'+A('assets/logos/'+b[0])+'" alt=""><div><b>'+esc(b[1])+'</b><span>'+esc(L().sub[b[2]])+'</span></div></div>').join('');$('#brands').innerHTML=bh+bh}
 
 /* ---------- pasos ---------- */
 const stWrap=$('#steps');
-stWrap.insertAdjacentHTML('beforeend',STEPS.map((s,i)=>'<button class="st" data-i="'+i+'"><span class="row"><span class="n">'+s[0]+'</span><span class="t">'+s[1]+'</span></span><span class="d">'+s[2]+'</span><i class="pb"></i></button>').join(''));
-const sts=$$('#steps .st'); let si=0, stT=null, stHover=false;
+stWrap.insertAdjacentHTML('beforeend',L().steps.map((s,i)=>'<button class="st" data-i="'+i+'"><span class="row"><span class="n">0'+(i+1)+'</span><span class="t"></span></span><span class="d"></span><i class="pb"></i></button>').join(''));
+const sts=$$('#steps .st'); let si=0, stHover=false;
+function stepTexts(){sts.forEach((b,i)=>{b.querySelector('.t').textContent=L().steps[i][0];b.querySelector('.d').textContent=L().steps[i][1]})}
 function setStep(i){si=i;sts.forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-expanded',k===i)});if(!RM&&!stHover) runBar(sts[i].querySelector('.pb'),4000)}
-setStep(0);
-stT=every(4000,()=>{if(!stHover) setStep((si+1)%sts.length)});
+stepTexts(); setStep(0);
+every(4000,()=>{if(!stHover) setStep((si+1)%sts.length)});
 sts.forEach(b=>b.addEventListener('click',()=>setStep(+b.dataset.i)));
 stWrap.addEventListener('pointerenter',()=>{stHover=true});
 stWrap.addEventListener('pointerleave',()=>{stHover=false;setStep(si)});
 
 /* ---------- trabajos ---------- */
-const rail=$('#rail'), prog=$('#wprog'); let list=WORKS.slice(), wPause=false;
+const rail=$('#rail'), prog=$('#wprog'); let list=WORKS.slice(), wPause=false, curF='all';
+const cap=w=>LANG==='en'?w[4]:w[3];
 function renderWorks(f){
-  list=WORKS.filter(w=>f==='all'||w[4]===f);
-  rail.innerHTML=list.map((w,i)=>'<button class="wk" data-i="'+i+'" style="--ar:'+w[1]+'"><img src="'+A('assets/work/'+w[0]+'.webp')+'" alt="'+esc(w[2]+' · '+w[3])+' (pieza de ejemplo)" loading="lazy"><span class="ex">Pieza de ejemplo</span><span class="cap"><b>'+esc(w[2])+'</b><span>'+esc(w[3])+'</span></span></button>').join('');
+  curF=f; list=WORKS.filter(w=>f==='all'||w[5]===f);
+  rail.innerHTML=list.map((w,i)=>'<button class="wk" data-i="'+i+'" style="--ar:'+w[1]+'"><img src="'+A('assets/work/'+w[0]+'.webp')+'" alt="'+esc(w[2]+' · '+cap(w)+' ('+L().piece.toLowerCase()+')')+'" loading="lazy"><span class="ex">'+esc(L().piece)+'</span><span class="cap"><b>'+esc(w[2])+'</b><span>'+esc(cap(w))+'</span></span></button>').join('');
   rail.scrollLeft=0; updProg();
   $$('#rail .wk').forEach(b=>b.addEventListener('click',()=>openLb(+b.dataset.i)));
 }
@@ -693,7 +779,7 @@ document.addEventListener('keydown',e=>{if(lbOpen)return;if(document.activeEleme
 
 /* lightbox */
 const lb=$('#lb'), lbi=$('#lbi'), lbc=$('#lbc'); let lbOpen=false, li=0;
-function showLb(i){li=(i+list.length)%list.length;const w=list[li];lbi.src=A('assets/work/'+w[0]+'.webp');lbi.alt=w[2]+' · '+w[3];lbc.innerHTML=esc(w[2])+'<span>'+esc(w[3])+' · Pieza de ejemplo</span>'}
+function showLb(i){li=(i+list.length)%list.length;const w=list[li];lbi.src=A('assets/work/'+w[0]+'.webp');lbi.alt=w[2]+' · '+cap(w);lbc.innerHTML=esc(w[2])+'<span>'+esc(cap(w))+' · '+esc(L().piece)+'</span>'}
 function openLb(i){lbOpen=true;showLb(i);lb.classList.add('on');$('#lbx').focus()}
 function closeLb(){lbOpen=false;lb.classList.remove('on')}
 $('#lbx').addEventListener('click',closeLb);
@@ -704,59 +790,53 @@ document.addEventListener('keydown',e=>{if(!lbOpen)return;if(e.key==='Escape')cl
 
 /* ---------- resultados ---------- */
 const big=$('#big'), bd=$('#bigdots'); let bi=0;
-bd.innerHTML=BIG.map((b,i)=>'<button class="dot" data-i="'+i+'" aria-label="'+esc(b[0]+' '+b[1])+'"></button>').join('');
+bd.innerHTML=L().big.map((b,i)=>'<button class="dot" data-i="'+i+'"></button>').join('');
 const bdots=$$('#bigdots .dot');
-function setBig(i,anim){bi=i;const f=()=>{big.querySelector('.v').textContent=BIG[i][0];big.querySelector('.c').textContent=BIG[i][1];big.querySelector('.s').textContent=BIG[i][2];big.classList.remove('fade')};
+function bigLabels(){bdots.forEach((d,i)=>d.setAttribute('aria-label',L().big[i][0]+' '+L().big[i][1]))}
+function setBig(i,anim){bi=i;const B=L().big[i];const f=()=>{big.querySelector('.v').textContent=B[0];big.querySelector('.c').textContent=B[1];big.querySelector('.s').textContent=B[2];big.classList.remove('fade')};
   bdots.forEach((d,k)=>d.classList.toggle('on',k===i));if(anim){big.classList.add('fade');setTimeout(f,330)}else f()}
-setBig(0,false);
-let bigT=every(3600,()=>setBig((bi+1)%BIG.length,true));
-bdots.forEach(d=>d.addEventListener('click',()=>{setBig(+d.dataset.i,true);if(bigT){clearInterval(bigT);bigT=every(5000,()=>setBig((bi+1)%BIG.length,true))}}));
+bigLabels(); setBig(0,false);
+let bigT=every(3600,()=>setBig((bi+1)%bdots.length,true));
+bdots.forEach(d=>d.addEventListener('click',()=>{setBig(+d.dataset.i,true);if(bigT){clearInterval(bigT);bigT=every(5000,()=>setBig((bi+1)%bdots.length,true))}}));
 const maxB=Math.max(...BARS.map(b=>b[1]));
 $('#bars').innerHTML=BARS.map(b=>'<div class="bar"><b>'+esc(b[0])+'</b><span class="tr"><i data-w="'+Math.max(4,b[1]/maxB*100)+'"></i></span><em>'+esc(b[2])+'</em></div>').join('');
-const th=THUMBS.map(t=>'<div class="th"><img src="'+A('assets/thumbs/'+t[0]+'.webp')+'" alt="" loading="lazy"><span>'+esc(t[1])+'<small>'+esc(t[2])+'</small></span></div>').join('');
-$('#thumbs').innerHTML=th+th;
+function renderThumbs(){const th=THUMBS.map(t=>{const lab=t[2].charAt(0)==='*'?L().sub[t[2].slice(1)]:t[2];return '<div class="th"><img src="'+A('assets/thumbs/'+t[0]+'.webp')+'" alt="" loading="lazy"><span>'+esc(num(t[1]))+'<small>'+esc(lab)+'</small></span></div>'}).join('');$('#thumbs').innerHTML=th+th}
 
 /* ---------- comunidad: comentarios ---------- */
-const CONV=[
- ['Argentina','martu.fc','M','¿La de Portugal blanca la tienen en talle M?','¡Hola Martu! Sí, te escribimos por privado con los talles que quedan.'],
- ['México','cami.rm','C','¿Cuánto tarda el envío a Monterrey?','¡Hola Cami! Te mandamos por mensaje el tiempo exacto para tu ciudad y el seguimiento.'],
- ['España','lu.madrid','L','¿Hacéis envíos a Madrid?','¡Hola Lu! Sí, claro. Os escribimos por privado con todos los detalles.'],
- ['Argentina','fede.gym','F','¿Hasta qué hora abren los sábados?','¡Hola Fede! Te pasamos por privado los horarios de esta semana.'],
- ['Colombia','nico.futbol','N','¿Es igual a la de la foto?','¡Sí, Nico! Te mandamos por privado fotos reales para que la veas bien.']
-];
 const cmBody=$('#cmBody'), cmC=$('#cmCountry'), cmD=$('#cmDots'); let ccv=0, cmTimers=[];
-cmD.innerHTML=CONV.map((c,i)=>'<button class="dot" data-i="'+i+'" aria-label="Conversación de '+esc(c[0])+'"></button>').join('');
+cmD.innerHTML=CONV.map((c,i)=>'<button class="dot" data-i="'+i+'"></button>').join('');
 const cdots=$$('#cmDots .dot');
 function showConv(i){
   cmTimers.forEach(clearTimeout);cmTimers=[];ccv=i;const c=CONV[i];
-  cdots.forEach((d,k)=>d.classList.toggle('on',k===i));
-  cmC.textContent='Ejemplo · '+c[0];
-  cmBody.innerHTML='<div class="msg q"><span class="av u">'+esc(c[2])+'</span><div><div class="bub"><span class="who">@'+esc(c[1])+'</span>'+esc(c[3])+'</div><span class="meta">hace 2 min</span></div></div>'
-    +'<div class="msg rep t"><span class="av">TM</span><div class="typing" aria-label="Escribiendo"><i></i><i></i><i></i></div></div>';
+  cdots.forEach((d,k)=>{d.classList.toggle('on',k===i);d.setAttribute('aria-label',L().conv+(LANG==='en'?CONV[k][1]:CONV[k][0]))});
+  cmC.textContent=L().cex+(LANG==='en'?c[1]:c[0]);
+  cmBody.innerHTML='<div class="msg q"><span class="av u">'+esc(c[3])+'</span><div><div class="bub"><span class="who">@'+esc(c[2])+'</span>'+esc(c[4])+'</div><span class="meta">'+esc(L().ago)+'</span></div></div>'
+    +'<div class="msg rep t"><span class="av">TM</span><div class="typing" aria-label="'+esc(L().typing)+'"><i></i><i></i><i></i></div></div>';
   const q=cmBody.querySelector('.q'), t=cmBody.querySelector('.t');
   const step=(ms,fn)=>cmTimers.push(setTimeout(fn,RM?0:ms));
   step(80,()=>q.classList.add('in'));
   step(900,()=>t.classList.add('in'));
-  step(2300,()=>{t.outerHTML='<div class="msg rep a"><span class="av">TM</span><div><div class="bub"><span class="who">Tu marca<em>Autor</em></span>'+esc(c[4])+'</div><span class="meta">Respondido al instante</span></div></div>';
+  step(2300,()=>{t.outerHTML='<div class="msg rep a"><span class="av">TM</span><div><div class="bub"><span class="who">'+esc(L().yb)+'<em>'+esc(L().author)+'</em></span>'+esc(c[5])+'</div><span class="meta">'+esc(L().replied)+'</span></div></div>';
     const a=cmBody.querySelector('.a');requestAnimationFrame(()=>a.classList.add('in'))});
 }
-showConv(0);
 let cmT=every(6500,()=>showConv((ccv+1)%CONV.length));
 cdots.forEach(d=>d.addEventListener('click',()=>{showConv(+d.dataset.i);if(cmT){clearInterval(cmT);cmT=every(8000,()=>showConv((ccv+1)%CONV.length))}}));
-
 
 /* ---------- contacto ---------- */
 const send=$('#send'), ferr=$('#ferr');
 function waMsg(){const v=id=>$(id).value.trim();
-  let m='Hola ITCOM! Soy '+(v('#fn')||'…')+' de '+(v('#fb')||'…')+'.\nMe interesa que manejen las redes de mi negocio.';
+  let m=L().msg(v('#fn')||'…',v('#fb')||'…');
   if(v('#fi')) m+='\nInstagram: '+v('#fi');
   if(v('#fm')) m+='\n'+v('#fm');
   return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)}
 function upd(){send.href=waMsg()}
 $$('#cform input,#cform textarea').forEach(el=>el.addEventListener('input',()=>{upd();ferr.textContent=''}));
-upd();
-send.addEventListener('click',e=>{if(!$('#fn').value.trim()||!$('#fb').value.trim()){e.preventDefault();ferr.textContent='Completá tu nombre y el de tu negocio.';(!$('#fn').value.trim()?$('#fn'):$('#fb')).focus()}});
+send.addEventListener('click',e=>{if(!$('#fn').value.trim()||!$('#fb').value.trim()){e.preventDefault();ferr.textContent=L().err;(!$('#fn').value.trim()?$('#fn'):$('#fb')).focus()}});
 $('#cform').addEventListener('submit',e=>e.preventDefault());
+
+/* ---------- cambiar idioma ---------- */
+function refresh(){setWord();setTick();renderBrands();stepTexts();renderWorks(curF);bigLabels();setBig(bi,false);renderThumbs();showConv(ccv);upd();ferr.textContent='';if(lbOpen)showLb(li)}
+$('#lang').addEventListener('click',e=>{const t=e.target.closest('[data-l]');const nl=t?t.dataset.l:(LANG==='es'?'en':'es');if(nl===LANG&&t)return;LANG=t?nl:(LANG==='es'?'en':'es');applyLang();refresh()});
 
 /* ---------- aparecer al scrollear + barras + contadores ---------- */
 function inView(el){const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0}
@@ -765,7 +845,7 @@ function countUp(el){const n=+el.dataset.n,pre=el.dataset.pre||'',suf=el.dataset
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const t=en.target;t.classList.add('in');
   t.querySelectorAll('.tr i').forEach(i=>i.style.width=i.dataset.w+'%');t.querySelectorAll('.kpis [data-n]').forEach(countUp);io.unobserve(t)}),{threshold:.15});
 $$('.rv').forEach(el=>io.observe(el));
-renderWorks('all');
+refresh();
 }
 </script>
 </body>
