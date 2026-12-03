@@ -127,16 +127,17 @@ h1,h2,h3,.disp{font-family:Montserrat,Inter,sans-serif;line-height:1.05;letter-s
 @keyframes bob{50%{transform:translateY(-8px)}}
 
 /* marquee */
-.strip{border-block:1px solid var(--line);background:var(--s1);padding:22px 0;position:relative;z-index:3}
-.strip p{text-align:center;font:700 .78rem/1 Montserrat,sans-serif;color:var(--dim);margin-bottom:16px}
+.strip{border-block:1px solid var(--line);background:var(--s1);padding:44px 0 48px;position:relative;z-index:3}
+.strip p{text-align:center;font:800 clamp(1.15rem,2.2vw,1.6rem)/1.2 Montserrat,sans-serif;color:var(--ink);margin:0 18px 28px}
 .mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mq-t{display:flex;gap:16px;width:max-content;animation:mq 38s linear infinite}
+.mq-t{display:flex;gap:22px;width:max-content;animation:mq 44s linear infinite}
 .mq:hover .mq-t{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
-.brand{display:flex;align-items:center;gap:12px;background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:10px 18px 10px 10px;flex:none}
-.brand img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:10px;padding:4px}
-.brand b{font:800 .95rem/1.1 Montserrat,sans-serif}
-.brand span{display:block;font-size:.78rem;color:var(--dim);font-weight:500}
+.brand{display:flex;align-items:center;gap:18px;background:var(--s2);border:1px solid var(--line);border-radius:22px;padding:16px 30px 16px 16px;flex:none;transition:border-color .3s,transform .3s}
+.brand:hover{border-color:rgba(255,107,26,.55);transform:translateY(-3px)}
+.brand img{width:80px;height:80px;object-fit:contain;background:#fff;border-radius:16px;padding:8px}
+.brand b{font:800 1.25rem/1.15 Montserrat,sans-serif}
+.brand span{display:block;font-size:.92rem;color:var(--mut);font-weight:500;margin-top:3px}
 
 /* honest6 */
 .h6{background:linear-gradient(180deg,var(--bg),#120c09 50%,var(--bg))}
@@ -344,6 +345,11 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   .wk{--h:330px}
   .whead .wctl{width:100%;justify-content:space-between}
   .bar{grid-template-columns:86px minmax(0,1fr) 54px;font-size:.85rem}
+  .strip{padding:34px 0 38px}
+  .brand{gap:14px;padding:12px 22px 12px 12px;border-radius:18px}
+  .brand img{width:62px;height:62px;border-radius:13px}
+  .brand b{font-size:1.08rem}
+  .brand span{font-size:.84rem}
   .kpis{gap:18px;flex-wrap:wrap}
   .panel,.form,.steps{padding:22px}
 }
