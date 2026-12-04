@@ -187,6 +187,54 @@ h1,h2,h3,.disp{font-family:Montserrat,Inter,sans-serif;line-height:1.05;letter-s
 .wc span{color:var(--mut);font-size:.94rem}
 .ctaband{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(90deg,rgba(255,107,26,.18),rgba(255,107,26,.04));border:1px solid rgba(255,107,26,.4);border-radius:22px;padding:22px 26px}
 .ctaband p{font:900 clamp(1.2rem,2.2vw,1.6rem)/1.2 Montserrat,sans-serif}
+/* diagnóstico */
+.dx{background:radial-gradient(700px 380px at 50% 0%,rgba(255,107,26,.14),transparent 70%),var(--bg)}
+.dxhead{text-align:center;display:flex;flex-direction:column;align-items:center}
+.dxhead .sub{margin-inline:auto}
+.dxbox{max-width:780px;margin:40px auto 0;background:var(--s1);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,4vw,40px);box-shadow:var(--sh);min-height:360px}
+.dxtop{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;font:700 .85rem/1 Montserrat,sans-serif;color:var(--dim)}
+.dxbar{height:6px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden;margin-bottom:28px}
+.dxbar i{display:block;height:100%;background:var(--or);border-radius:6px;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.dxq{font:900 clamp(1.35rem,2.8vw,1.9rem)/1.15 Montserrat,sans-serif;margin-bottom:22px;text-wrap:balance}
+.dxo{display:grid;gap:10px}
+.dxo button{display:flex;align-items:center;gap:14px;text-align:left;min-height:56px;padding:14px 18px;border-radius:16px;border:1.5px solid var(--line2);background:rgba(255,255,255,.03);font:600 1rem/1.3 Inter,sans-serif;transition:border-color .2s,background .2s,transform .2s}
+.dxo button:hover{border-color:var(--or);background:rgba(255,107,26,.08);transform:translateX(4px)}
+.dxo button.sel{border-color:var(--or);background:rgba(255,107,26,.16)}
+.dxo button b{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(255,107,26,.15);color:var(--or);font:900 .85rem Montserrat,sans-serif}
+.dxback{margin-top:18px;color:var(--mut);font-weight:600;min-height:44px}
+.dxback:hover{color:var(--or2)}
+.dxin{animation:dxin .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes dxin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.dxres{display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;align-items:center}
+.gauge{position:relative;width:170px;height:170px}
+.gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
+.gauge circle{fill:none;stroke-width:12}
+.gauge .bgc{stroke:rgba(255,255,255,.08)}
+.gauge .fgc{stroke:var(--or);stroke-linecap:round;transition:stroke-dashoffset 1.3s cubic-bezier(.2,.8,.2,1)}
+.gauge b{position:absolute;inset:0;display:grid;place-items:center;font:900 italic 2.8rem/1 Montserrat,sans-serif}
+.gauge b small{display:block;font:700 .8rem/1 Inter,sans-serif;color:var(--dim);font-style:normal;margin-top:4px;text-align:center}
+.dxres h3{font:900 clamp(1.3rem,2.4vw,1.7rem)/1.15 Montserrat,sans-serif;margin-bottom:8px}
+.dxres>div>p{color:var(--mut)}
+.recs{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px}
+.recs h4{font:800 1rem/1.2 Montserrat,sans-serif;margin-bottom:12px}
+.recs ul{list-style:none;display:grid;gap:10px}
+.recs li{display:flex;gap:12px;align-items:flex-start;color:#e9e1da}
+.recs li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:7px;background:rgba(255,107,26,.16);color:var(--or);display:grid;place-items:center;font-weight:900;font-size:.8rem;margin-top:1px}
+.dxact{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap}
+/* planes */
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px;align-items:stretch}
+.pc{position:relative;display:flex;flex-direction:column;background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:28px;transition:transform .3s,border-color .3s}
+.pc:hover{transform:translateY(-6px);border-color:rgba(255,107,26,.5)}
+.pc.rec{border:2px solid var(--or);background:linear-gradient(180deg,rgba(255,107,26,.12),var(--s1) 45%)}
+.pc .pt{position:absolute;top:-13px;left:24px;background:var(--or);color:#160b04;font:800 .74rem/1 Montserrat,sans-serif;padding:7px 12px;border-radius:999px}
+.pc h3{font:900 1.5rem/1.1 Montserrat,sans-serif}
+.pc>p{color:var(--mut);margin:8px 0 20px;min-height:3em}
+.pc ul{list-style:none;display:grid;gap:10px;margin-bottom:24px}
+.pc li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem}
+.pc li::before{content:"✓";color:var(--or);font-weight:900}
+.pc .pp{margin-top:auto;font:800 .95rem/1.2 Montserrat,sans-serif;color:var(--or2);margin-bottom:14px}
+.pc .btn{width:100%}
+
 /* faq */
 .fgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
 .qs{display:grid;gap:12px}
@@ -396,6 +444,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   .mmenu a.btn{border:0;margin-top:14px}
   .hgrid,.redes,.rgrid,.team,.ngrid,.cgrid,.h6grid,.fgrid{grid-template-columns:minmax(0,1fr)}
   .wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pgrid{grid-template-columns:minmax(0,1fr);max-width:520px}
   .cm{position:static}
       .steps{position:static}
   .deck{height:470px;min-height:0}
@@ -410,6 +459,11 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   .card{width:58%}
   .chip{font-size:.76rem;padding:8px 11px}
   .gi{height:180px}
+  .dxres{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+  .recs{text-align:left;width:100%}
+  .dxact{width:100%}
+  .dxact .btn{width:100%;white-space:normal;text-align:center;line-height:1.25}
+  .gauge{width:150px;height:150px}
   .svcpick{grid-template-columns:minmax(0,1fr)}
   .stage{height:430px;--tx:-100px;--ty:84px}
   .nc{width:148px;left:9%;bottom:34px;padding:11px 9px 9px;gap:6px}
@@ -460,6 +514,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
       <a href="#redes" data-i18n="n1">Redes</a>
       <a href="#nfc" data-i18n="n6">Tarjetas NFC</a>
       <a href="#trabajos" data-i18n="n3">Trabajos</a>
+      <a href="#planes" data-i18n="n7">Planes</a>
       <a href="#resultados" data-i18n="n4">Resultados</a>
       <a href="#equipo" data-i18n="n5">Equipo</a>
     </nav>
@@ -474,6 +529,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   <a href="#redes" data-i18n="n1">Redes</a>
   <a href="#nfc" data-i18n="n6">Tarjetas NFC</a>
   <a href="#trabajos" data-i18n="n3">Trabajos</a>
+  <a href="#planes" data-i18n="n7">Planes</a>
   <a href="#resultados" data-i18n="n4">Resultados</a>
   <a href="#equipo" data-i18n="n5">Equipo</a>
   <a href="#contacto" class="btn btn-or" data-i18n="talk">Hablemos</a>
@@ -496,7 +552,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
       <p class="lead" data-i18n="lead">En ITCOM hacemos que tu marca se vea, armamos comunidad y le respondemos a cada comentario y mensaje. Vos te ocupás de vender; nosotros, de que te elijan.</p>
       <div class="ctas">
         <a href="#contacto" class="btn btn-or" data-i18n="cta">Quiero que manejen mis redes →</a>
-        <a href="#trabajos" class="btn btn-gh" data-i18n="seework">Ver trabajos</a>
+        <a href="#diagnostico" class="btn btn-gh" data-i18n="seework">Diagnosticá tu cuenta</a>
       </div>
       <div class="tick" aria-live="polite">
         <small data-i18n="tickl">Lo que ya hicimos en redes</small>
@@ -612,6 +668,18 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   </div>
 </section>
 
+<!-- DIAGNOSTICO -->
+<section class="band dx" id="diagnostico">
+  <div class="wrap">
+    <div class="dxhead">
+      <p class="kick rv" data-i18n="k10">Diagnóstico express</p>
+      <h2 class="h2 rv" data-i18n="h2i">¿Cómo están <em>tus redes</em>?</h2>
+      <p class="sub rv" data-i18n="s10">Respondé 5 preguntas y en un minuto te decimos qué le falta a tu cuenta. Sin registrarte.</p>
+    </div>
+    <div class="dxbox rv" id="dxbox" aria-live="polite"></div>
+  </div>
+</section>
+
 <!-- TRABAJOS -->
 <section class="band" id="trabajos" style="background:var(--s1);overflow:hidden">
   <div class="wrap">
@@ -690,6 +758,16 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   </div>
 </section>
 
+<!-- PLANES -->
+<section class="band plans" id="planes">
+  <div class="wrap">
+    <p class="kick rv" data-i18n="k11">Planes</p>
+    <h2 class="h2 rv" data-i18n="h2j">Elegí cómo <em>arrancar</em></h2>
+    <p class="sub rv" data-i18n="s11">Todos los planes incluyen estrategia y un informe cada mes. El precio depende de cuánto contenido necesites: escribinos y te lo pasamos.</p>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section class="band faq" id="faq">
   <div class="wrap fgrid">
@@ -744,7 +822,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   <div class="wrap fin">
     <a href="#inicio" class="logo" aria-label="ITCOM"><span class="mk"><b>ITCOM</b><i></i></span><span class="tg" data-i18n="tg">Agencia de<br>comunicación</span></a>
     <p>© <span id="yr">2026</span> <span data-i18n="foot">ITCOM · Agencia de comunicación · Buenos Aires</span></p>
-    <div class="flinks"><a href="#redes" data-i18n="n1">Redes</a><a href="#nfc" data-i18n="n6">Tarjetas NFC</a><a href="#trabajos" data-i18n="n3">Trabajos</a><a href="#contacto" data-i18n="k6">Contacto</a></div>
+    <div class="flinks"><a href="#redes" data-i18n="n1">Redes</a><a href="#nfc" data-i18n="n6">Tarjetas NFC</a><a href="#trabajos" data-i18n="n3">Trabajos</a><a href="#planes" data-i18n="n7">Planes</a><a href="#contacto" data-i18n="k6">Contacto</a></div>
   </div>
 </footer>
 
@@ -766,7 +844,7 @@ const EN={
  kick0:'Community management · Creative direction',
  h1:'Without strong social media, your business',
  lead:'At ITCOM we make your brand visible, build community and reply to every comment and message. You focus on selling; we make sure people choose you.',
- cta:'I want you to run my socials →',seework:'See our work',tickl:"What we've already done on social media",
+ cta:'I want you to run my socials →',seework:'Check your account',tickl:"What we've already done on social media",
  chip1:'Creative direction',chip2:'+1.4M views with brands',dlab:'Sample pieces',strip:"Brands and teams we've worked with",
  k1:'Service 01',h2a:"Your socials, <em>in ITCOM's hands</em>",s1:'We make you visible, build community and reply to every person. You run your business.',
  i1:'Visibility',i2:'Community',i3:'Replies to comments and DMs',i4:'Reels and TikToks',i5:'Creative direction',i6:'Monthly report',how:'How we work',
@@ -790,6 +868,8 @@ const EN={
  s6:"Tell us what your business does and what you need. We'll get back to you with a tailored proposal, no strings attached.",
  fh:'Tell us about your project',lfn:'Name',lfb:'Business',lfi:'Business Instagram (optional)',lfm:'Message',
  send:'Send via WhatsApp →',fnote:'WhatsApp opens with your message ready to send.',foot:'ITCOM · Communication agency · Buenos Aires',
+ n7:'Plans',k10:'Express check-up',h2i:'How are <em>your socials</em> doing?',s10:"Answer 5 questions and in one minute we'll tell you what your account is missing. No sign-up.",
+ k11:'Plans',h2j:'Choose how <em>to start</em>',s11:'Every plan includes strategy and a monthly report. The price depends on how much content you need: message us and we will send it to you.',
  k9:'Service 02',h2h:'More Google reviews, <em>with one tap</em>',
  s9:'A display for your counter, register or tables. Your customer taps their phone or scans the QR and your review page opens right away. No searching, no downloads.',
  pr1:'<b>Tap or scan</b><span>Works with NFC and also has a QR code for phones without it.</span>',pr2:'<b>Black or white</b><span>For the register, the counter or the tables.</span>',pr3:'<b>Straight to your profile</b><span>Takes people to your Google review page.</span>',
@@ -826,7 +906,21 @@ const D={
   sub:{club:'Club de esports',riot:'Con Farenvehn',colab:'Colaboración',team:'Equipo de esports'},
   piece:'Pieza de ejemplo',ago:'hace 2 min',author:'Autor',replied:'Respondido al instante',typing:'Escribiendo',cex:'Ejemplo · ',yb:'Tu marca',av:'TM',
   conv:'Conversación de ',err:'Completá tu nombre y el de tu negocio.',wa:'Hola ITCOM! Quiero info sobre sus servicios',
-  msg:(n,b,v)=>'Hola ITCOM! Soy '+n+' de '+b+'.\nMe interesa: '+v+'.',svcs:['el manejo de redes de mi negocio','las tarjetas NFC para reseñas de Google','el manejo de redes y las tarjetas NFC'],tap:'Acercar el celular',again:'Volver a empezar',star:' estrella',stars:' estrellas',loc:'es-AR'},
+  msg:(n,b,v)=>'Hola ITCOM! Soy '+n+' de '+b+'.\nMe interesa: '+v+'.',svcs:['el manejo de redes de mi negocio','las tarjetas NFC para reseñas de Google','el manejo de redes y las tarjetas NFC'],tap:'Acercar el celular',again:'Volver a empezar',star:' estrella',stars:' estrellas',loc:'es-AR',
+  dx:{qn:'Pregunta ',of:' de ',back:'← Atrás',again:'Hacer de nuevo',recT:'Lo que haríamos con tu cuenta',recOk:'Mantener el ritmo y llevar tu cuenta al siguiente nivel.',send:'Mandame este diagnóstico por WhatsApp →',pts:'de 100',
+   q:[['¿Cada cuánto publicás en tus redes?',['Casi nunca','1 o 2 veces por semana','3 o más veces por semana'],'Un calendario fijo de publicaciones, para que tu cuenta nunca quede quieta.','Publicación'],
+      ['¿Hacés reels o videos cortos?',['No','A veces','Siempre'],'Reels y TikToks pensados para frenar el scroll y llegar a gente nueva.','Videos'],
+      ['¿Respondés los comentarios y mensajes?',['Tardo días o no respondo','En el día','Al instante'],'Respuestas rápidas a cada comentario y mensaje: quien pregunta, está por comprar.','Respuestas'],
+      ['¿Tu cuenta tiene una estética reconocible?',['No, cada post es distinto','Más o menos','Sí, tiene su estilo'],'Una línea gráfica propia, para que tu marca se reconozca de un vistazo.','Estética'],
+      ['¿Cuántas reseñas tenés en Google?',['Pocas o ninguna','Algunas','Muchas y recientes'],'Tarjetas NFC en tu local para sumar reseñas en Google con un toque.','Reseñas']],
+   res:[['Tu marca está casi invisible','Hoy cuesta que te encuentren y te elijan. La buena noticia: hay mucho para mejorar, y rápido.'],
+        ['Vas bien, pero estás dejando ventas en la mesa','Tenés una base. Con constancia y estrategia, tu cuenta puede rendir mucho más.'],
+        ['¡Muy bien! Ahora toca crecer','Tu cuenta está activa. El próximo paso es escalar: más alcance, más comunidad y más ventas.']],
+   wa:(sc,t,a)=>'Hola ITCOM! Hice el diagnóstico de la web y me dio '+sc+'/100 ('+t+').\n'+a+'\n¿Me ayudan a mejorar mis redes?'},
+  plans:[['Presencia','Para que tu marca esté activa y ordenada.',['Estrategia y calendario mensual','Diseño de posts e historias','Publicación con constancia','Informe mensual'],''],
+         ['Crecimiento','Para crecer y vender más con tus redes.',['Todo lo de Presencia','Reels y TikToks','Dirección creativa','Respuesta a comentarios y mensajes'],'Recomendado'],
+         ['A medida','Para marcas que necesitan algo distinto.',['El plan que tu negocio necesita','Más contenido o más redes','Tarjetas NFC para tu local','Lo armamos juntos'],'']],
+  price:'Consultá el precio',want:'Quiero este plan →',pwa:n=>'Hola ITCOM! Me interesa el plan '+n+'. ¿Me pasan el precio?'},
  en:{title:'ITCOM · Communication agency',
   words:["doesn't exist.","doesn't sell.","isn't seen.","doesn't grow."],
   tick:[['8M','views on a single video'],['+1.4M','views on brand videos'],['1M','monthly views for an esports club'],['17K','followers, from scratch']],
@@ -835,7 +929,21 @@ const D={
   sub:{club:'Esports club',riot:'With Farenvehn',colab:'Collaboration',team:'Esports team'},
   piece:'Sample piece',ago:'2 min ago',author:'Author',replied:'Replied instantly',typing:'Typing',cex:'Example · ',yb:'Your brand',av:'YB',
   conv:'Conversation from ',err:'Please add your name and your business name.',wa:"Hi ITCOM! I'd like info about your services",
-  msg:(n,b,v)=>"Hi ITCOM! I'm "+n+' from '+b+".\nI'm interested in "+v+'.',svcs:["social media management for my business",'the NFC review displays','social media management and the NFC review displays'],tap:'Hold the phone near it',again:'Start over',star:' star',stars:' stars',loc:'en-US'}
+  msg:(n,b,v)=>"Hi ITCOM! I'm "+n+' from '+b+".\nI'm interested in "+v+'.',svcs:["social media management for my business",'the NFC review displays','social media management and the NFC review displays'],tap:'Hold the phone near it',again:'Start over',star:' star',stars:' stars',loc:'en-US',
+  dx:{qn:'Question ',of:' of ',back:'← Back',again:'Start over',recT:"What we'd do with your account",recOk:'Keep the pace and take your account to the next level.',send:'Send me this check-up on WhatsApp →',pts:'out of 100',
+   q:[['How often do you post on your socials?',['Almost never','Once or twice a week','3 or more times a week'],'A fixed posting calendar, so your account never goes quiet.','Posting'],
+      ['Do you make Reels or short videos?',['No','Sometimes','Always'],'Reels and TikToks designed to stop the scroll and reach new people.','Videos'],
+      ['Do you reply to comments and messages?',['It takes me days, or I don\'t','Same day','Instantly'],'Fast replies to every comment and message: whoever asks is about to buy.','Replies'],
+      ['Does your account have a recognizable look?',['No, every post looks different','Sort of','Yes, it has its own style'],'Your own visual identity, so your brand is recognized at a glance.','Look'],
+      ['How many Google reviews do you have?',['Few or none','Some','Lots of recent ones'],'NFC displays in your store to collect Google reviews with one tap.','Reviews']],
+   res:[['Your brand is almost invisible',"Right now it's hard for people to find and choose you. The good news: there's a lot to improve, fast."],
+        ["You're doing OK, but leaving sales on the table",'You have a base. With consistency and strategy, your account can do much more.'],
+        ['Great! Now it\'s time to grow','Your account is active. Next step: scale up with more reach, more community and more sales.']],
+   wa:(sc,t,a)=>"Hi ITCOM! I took the check-up on your website and scored "+sc+'/100 ('+t+').\n'+a+'\nCan you help me improve my socials?'},
+  plans:[['Presence','For an active, organized brand.',['Strategy and monthly calendar','Post and story design','Consistent posting','Monthly report'],''],
+         ['Growth','To grow and sell more through your socials.',['Everything in Presence','Reels and TikToks','Creative direction','Replies to comments and DMs'],'Recommended'],
+         ['Custom','For brands that need something different.',['The plan your business needs','More content or more networks','NFC displays for your store','We build it together'],'']],
+  price:'Ask for pricing',want:'I want this plan →',pwa:n=>"Hi ITCOM! I'm interested in the "+n+' plan. Could you send me the price?'}
 };
 const DECK=['resortes-alfredo','kiddo-burger','itcom-visibilidad','wakeup-prensa','resortes-alfredo-historia','itcom-red-social'];
 const BRANDS=[['farenvehn.webp','Farenvehn','club'],['riot.webp','Riot Games','riot'],['redragon.webp','Redragon','colab'],['temu.svg','Temu','colab'],['platinogear.webp','PlatinoGear','colab'],['esportunity.webp','Esportunity','colab'],['oxen.webp','Oxen','team']];
@@ -1003,8 +1111,41 @@ $$('[data-svc]').forEach(a=>a.addEventListener('click',()=>{$(a.dataset.svc==='n
 send.addEventListener('click',e=>{if(!$('#fn').value.trim()||!$('#fb').value.trim()){e.preventDefault();ferr.textContent=L().err;(!$('#fn').value.trim()?$('#fn'):$('#fb')).focus()}});
 $('#cform').addEventListener('submit',e=>e.preventDefault());
 
+/* ---------- diagnóstico express ---------- */
+const dxbox=$('#dxbox'); let dxStep=0, dxAns=[];
+const DX=()=>L().dx;
+function dxRender(anim){
+  const X=DX(), n=X.q.length;
+  if(dxStep<n){
+    const q=X.q[dxStep];
+    dxbox.innerHTML='<div class="'+(anim?'dxin':'')+'"><div class="dxtop"><span>'+esc(X.qn+(dxStep+1)+X.of+n)+'</span></div><div class="dxbar"><i style="width:'+(dxStep/n*100)+'%"></i></div>'
+      +'<h3 class="dxq">'+esc(q[0])+'</h3><div class="dxo">'+q[1].map((o,i)=>'<button data-v="'+i+'"'+(dxAns[dxStep]===i?' class="sel"':'')+'><b>'+'ABC'[i]+'</b>'+esc(o)+'</button>').join('')+'</div>'
+      +(dxStep>0?'<button class="dxback" id="dxback">'+esc(X.back)+'</button>':'')+'</div>';
+    $$('#dxbox .dxo button').forEach(b=>b.addEventListener('click',()=>{dxAns[dxStep]=+b.dataset.v;b.classList.add('sel');setTimeout(()=>{dxStep++;dxRender(true)},RM?0:220)}));
+    const bk=$('#dxback'); if(bk) bk.addEventListener('click',()=>{dxStep--;dxRender(true)});
+  } else {
+    const sc=Math.round(dxAns.reduce((a,v)=>a+v,0)/(n*2)*100), lvl=sc<40?0:sc<70?1:2, R0=X.res[lvl];
+    const recs=X.q.map((q,i)=>dxAns[i]<2?q[2]:null).filter(Boolean);
+    const C=2*Math.PI*74;
+    const sum=X.q.map((q,i)=>'• '+q[3]+': '+q[1][dxAns[i]]).join('\n');
+    const wa='https://wa.me/'+WA+'?text='+encodeURIComponent(X.wa(sc,R0[0],sum));
+    dxbox.innerHTML='<div class="dxres '+(anim?'dxin':'')+'"><div class="gauge"><svg viewBox="0 0 170 170"><circle class="bgc" cx="85" cy="85" r="74"/><circle class="fgc" id="fgc" cx="85" cy="85" r="74" stroke-dasharray="'+C+'" stroke-dashoffset="'+C+'"/></svg><b><span><span id="dxn">0</span><small>'+esc(X.pts)+'</small></span></b></div>'
+      +'<div><h3>'+esc(R0[0])+'</h3><p>'+esc(R0[1])+'</p></div>'
+      +'<div class="recs"><h4>'+esc(X.recT)+'</h4><ul>'+(recs.length?recs:[X.recOk]).map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul></div>'
+      +'<div class="dxact"><a class="btn btn-or" target="_blank" rel="noopener" href="'+wa+'">'+esc(X.send)+'</a><button class="btn btn-gh" id="dxagain">'+esc(X.again)+'</button></div></div>';
+    $('#dxagain').addEventListener('click',()=>{dxStep=0;dxAns=[];dxRender(true)});
+    requestAnimationFrame(()=>{$('#fgc').style.strokeDashoffset=C*(1-sc/100)});
+    const el=$('#dxn'); if(RM||!anim){el.textContent=sc}else{const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1300),e=1-Math.pow(1-p,3);el.textContent=Math.round(sc*e);if(p<1)requestAnimationFrame(f)})(t0)}
+  }
+}
+
+/* ---------- planes ---------- */
+function renderPlans(){
+  $('#pgrid').innerHTML=L().plans.map(p=>'<div class="pc'+(p[3]?' rec':'')+'">'+(p[3]?'<span class="pt">'+esc(p[3])+'</span>':'')+'<h3>'+esc(p[0])+'</h3><p>'+esc(p[1])+'</p><ul>'+p[2].map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul><div class="pp">'+esc(L().price)+'</div><a class="btn '+(p[3]?'btn-or':'btn-gh')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(L().pwa(p[0]))+'">'+esc(L().want)+'</a></div>').join('');
+}
+
 /* ---------- cambiar idioma ---------- */
-function refresh(){setWord();setTick();renderBrands();stepTexts();renderGallery();bigLabels();setBig(bi,false);renderThumbs();nfcLang();upd();ferr.textContent=''}
+function refresh(){setWord();setTick();renderBrands();stepTexts();renderGallery();bigLabels();setBig(bi,false);renderThumbs();nfcLang();dxRender(false);renderPlans();upd();ferr.textContent=''}
 $('#lang').addEventListener('click',e=>{const t=e.target.closest('[data-l]');const nl=t?t.dataset.l:(LANG==='es'?'en':'es');if(nl===LANG&&t)return;LANG=t?nl:(LANG==='es'?'en':'es');applyLang();refresh()});
 
 /* ---------- aparecer al scrollear + barras + contadores ---------- */
