@@ -197,35 +197,12 @@ h1,h2,h3,.disp{font-family:Montserrat,Inter,sans-serif;line-height:1.05;letter-s
 .st.on .pb.run{animation:fill var(--dur,4s) linear forwards}
 
 /* works */
-.whead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-.filters{display:flex;gap:8px;flex-wrap:wrap}
-.fb{min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line2);font:700 .9rem/1 Montserrat,sans-serif;color:#e9e1da;transition:.2s}
-.fb:hover{border-color:var(--or)}
-.fb.on{background:var(--or);border-color:var(--or);color:#160b04}
-.rail{--gut:max(4vw,18px,calc((100vw - var(--wrap))/2 + 4vw));display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:34px var(--gut) 18px;scroll-padding-inline:var(--gut);margin-top:6px;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-.wk{flex:none;scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;height:var(--h,420px);aspect-ratio:var(--ar);background:var(--s2);box-shadow:var(--sh);transition:transform .35s}
-.wk:hover{transform:translateY(-8px)}
-.wk img{width:100%;height:100%;object-fit:cover}
-.wk .ex{position:absolute;top:10px;left:10px;background:rgba(11,9,8,.8);color:#fff;font:700 .7rem/1 Montserrat,sans-serif;padding:7px 10px;border-radius:999px;backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.15)}
-.wk .cap{position:absolute;left:10px;right:10px;bottom:10px;text-align:left;background:rgba(11,9,8,.82);backdrop-filter:blur(6px);border-radius:12px;padding:10px 12px;transform:translateY(8px);opacity:.92;transition:.3s}
-.wk:hover .cap{transform:none;opacity:1}
-.wk .cap b{display:block;font:800 .92rem/1.2 Montserrat,sans-serif}
-.wk .cap span{font-size:.8rem;color:var(--mut)}
-.wctl{display:flex;align-items:center;gap:14px;justify-content:flex-end}
-.arr{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line2);display:grid;place-items:center;font-size:1.2rem;transition:.2s}
-.arr:hover{border-color:var(--or);background:var(--or);color:#160b04}
-.wprog{flex:1;max-width:260px;height:3px;background:var(--line);border-radius:3px;overflow:hidden}
-.wprog i{display:block;height:100%;width:20%;background:var(--or);transition:width .4s,margin .4s}
-.lb{position:fixed;inset:0;z-index:100;background:rgba(6,5,4,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:24px}
-.lb.on{display:flex}
-.lb img{max-height:80vh;max-width:min(92vw,640px);border-radius:14px;box-shadow:var(--sh)}
-.lb p{font:800 1rem/1.3 Montserrat,sans-serif;text-align:center}
-.lb p span{display:block;font:500 .88rem Inter,sans-serif;color:var(--mut)}
-.lb .x,.lb .pv,.lb .nx{position:absolute;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.1);font-size:1.4rem;display:grid;place-items:center;transition:.2s}
-.lb .x:hover,.lb .pv:hover,.lb .nx:hover{background:var(--or);color:#160b04}
-.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%}.lb .nx{right:18px;top:50%}
-
+.gal{display:grid;gap:16px;margin-top:40px}
+.gl .mq-t{gap:16px;animation-duration:70s}
+.gl .mq-t.rev{animation-direction:reverse;animation-duration:80s}
+.gi{flex:none;height:250px;border-radius:12px;overflow:hidden;background:var(--s2);opacity:.85;transition:opacity .3s}
+.gi img{height:100%;width:auto;display:block}
+.gl:hover .gi{opacity:1}
 /* results */
 .res{overflow:hidden}
 .res .bgfix{position:absolute;inset:0;background:url(assets/bg/oficina-3.webp) center/cover;opacity:.16}
@@ -342,8 +319,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   .deck{height:400px}
   .card{width:58%}
   .chip{font-size:.76rem;padding:8px 11px}
-  .wk{--h:330px}
-  .whead .wctl{width:100%;justify-content:space-between}
+  .gi{height:180px}
   .bar{grid-template-columns:86px minmax(0,1fr) 54px;font-size:.85rem}
   .strip{padding:34px 0 38px}
   .brand{gap:14px;padding:12px 22px 12px 12px;border-radius:18px}
@@ -475,24 +451,15 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
 </section>
 
 <!-- TRABAJOS -->
-<section class="band" id="trabajos" style="background:var(--s1)">
-  <div class="wrap whead">
-    <div>
-      <p class="kick rv" data-i18n="k3">Trabajos</p>
-      <h2 class="h2 rv" data-i18n="h2c">Piezas que <em>frenan el scroll</em></h2>
-      <p class="sub rv" data-i18n="s3">Piezas de ejemplo de dirección creativa y diseño de ITCOM, para distintos rubros. Tocá una para verla grande.</p>
-    </div>
-    <div class="filters rv" id="filters" role="group" aria-label="Filtrar trabajos">
-      <button class="fb on" data-f="all" data-i18n="fall">Todos</button>
-      <button class="fb" data-f="neg" data-i18n="fneg">Marcas</button>
-      <button class="fb" data-f="itc">ITCOM</button>
-    </div>
+<section class="band" id="trabajos" style="background:var(--s1);overflow:hidden">
+  <div class="wrap">
+    <p class="kick rv" data-i18n="k3">Trabajos</p>
+    <h2 class="h2 rv" data-i18n="h2c">Piezas que <em>frenan el scroll</em></h2>
+    <p class="sub rv" data-i18n="s3">Piezas de ejemplo de dirección creativa y diseño de ITCOM, para distintos rubros.</p>
   </div>
-  <div class="rail" id="rail" aria-label="Carrusel de trabajos"></div>
-  <div class="wrap wctl">
-    <div class="wprog"><i id="wprog"></i></div>
-    <button class="arr" id="wprev" aria-label="Anterior">←</button>
-    <button class="arr" id="wnext" aria-label="Siguiente">→</button>
+  <div class="gal rv" aria-label="Piezas de ejemplo">
+    <div class="mq gl"><div class="mq-t" id="g1"></div></div>
+    <div class="mq gl"><div class="mq-t rev" id="g2"></div></div>
   </div>
 </section>
 
@@ -593,13 +560,6 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
 
 <a class="wa" data-wa href="https://wa.me/5491172535215?text=Hola%20ITCOM!%20Quiero%20info%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.7-.85-2-.95-.26-.1-.45-.15-.64.15-.19.29-.73.94-.9 1.13-.16.19-.33.21-.62.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.5.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.08-.15-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49l-.55-.01c-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38s1.02 2.76 1.17 2.95c.15.19 2.01 3.07 4.87 4.31.68.29 1.21.47 1.62.6.68.22 1.3.19 1.79.11.55-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34zM12 2a10 10 0 00-8.6 15.06L2 22l5.05-1.32A10 10 0 1012 2z"/></svg></a>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Trabajo ampliado">
-  <button class="x" id="lbx" aria-label="Cerrar">✕</button>
-  <button class="pv" id="lbp" aria-label="Anterior">‹</button>
-  <img id="lbi" alt="">
-  <p id="lbc"></p>
-  <button class="nx" id="lbn" aria-label="Siguiente">›</button>
-</div>
 
 <script>
 {
@@ -627,8 +587,7 @@ const EN={
  g3:'<strong>Questions that turn into sales</strong><span>Sizes, shipping, prices: nobody is left without an answer.</span>',
  g4:'<strong>A community that takes part</strong><span>Polls, giveaways and content from your own customers.</span>',
  yb:'Your brand',av:'YB',pc:'Post comments',ex:'Example',
- k3:'Work',h2c:'Pieces that <em>stop the scroll</em>',s3:"Sample pieces of ITCOM's creative direction and design for different industries. Tap one to see it bigger.",
- fall:'All',fneg:'Brands',
+ k3:'Work',h2c:'Pieces that <em>stop the scroll</em>',s3:"Sample pieces of ITCOM's creative direction and design for different industries.",
  k4:'Results',h2d:'Real numbers, <em>not promises</em>',
  s4:"What Máximo Gibaut, ITCOM's founder, achieved with his own content and with brands. That same way of working is what we bring to your socials.",
  bvt:'Views on brand videos',btot:'+1.4M in total',ch:"Farenvehn case: the club's content went viral",
@@ -770,38 +729,13 @@ sts.forEach(b=>b.addEventListener('click',()=>setStep(+b.dataset.i)));
 stWrap.addEventListener('pointerenter',()=>{stHover=true});
 stWrap.addEventListener('pointerleave',()=>{stHover=false;setStep(si)});
 
-/* ---------- trabajos ---------- */
-const rail=$('#rail'), prog=$('#wprog'); let list=WORKS.slice(), wPause=false, curF='all';
+/* ---------- trabajos: galería que pasa ---------- */
 const cap=w=>LANG==='en'?w[4]:w[3];
-function renderWorks(f){
-  curF=f; list=WORKS.filter(w=>f==='all'||w[5]===f);
-  rail.innerHTML=list.map((w,i)=>'<button class="wk" data-i="'+i+'" style="--ar:'+w[1]+'"><img src="'+A('assets/work/'+w[0]+'.webp')+'" alt="'+esc(w[2]+' · '+cap(w)+' ('+L().piece.toLowerCase()+')')+'" loading="lazy"><span class="ex">'+esc(L().piece)+'</span><span class="cap"><b>'+esc(w[2])+'</b><span>'+esc(cap(w))+'</span></span></button>').join('');
-  rail.scrollLeft=0; updProg();
-  $$('#rail .wk').forEach(b=>b.addEventListener('click',()=>openLb(+b.dataset.i)));
+function renderGallery(){
+  const it=w=>'<div class="gi"><img src="'+A('assets/work/'+w[0]+'.webp')+'" alt="'+esc(w[2]+' · '+cap(w)+' ('+L().piece.toLowerCase()+')')+'" loading="lazy"></div>';
+  const r1=WORKS.filter((w,i)=>i%2===0).map(it).join(''), r2=WORKS.filter((w,i)=>i%2===1).map(it).join('');
+  $('#g1').innerHTML=r1.repeat(4); $('#g2').innerHTML=r2.repeat(4);
 }
-function updProg(){const max=rail.scrollWidth-rail.clientWidth;const vis=Math.min(1,rail.clientWidth/rail.scrollWidth);prog.style.width=(vis*100)+'%';prog.style.marginLeft=(max>0?(rail.scrollLeft/max)*(100-vis*100):0)+'%'}
-function stepRail(dir){const c=rail.querySelector('.wk');if(!c)return;const w=c.getBoundingClientRect().width+18;const max=rail.scrollWidth-rail.clientWidth;
-  if(dir>0&&rail.scrollLeft>=max-4) rail.scrollTo({left:0}); else if(dir<0&&rail.scrollLeft<=4) rail.scrollTo({left:max}); else rail.scrollBy({left:dir*w})}
-rail.addEventListener('scroll',updProg,{passive:true});
-window.addEventListener('resize',updProg);
-$('#wnext').addEventListener('click',()=>stepRail(1));
-$('#wprev').addEventListener('click',()=>stepRail(-1));
-['pointerenter','focusin','touchstart'].forEach(ev=>rail.addEventListener(ev,()=>{wPause=true},{passive:true}));
-rail.addEventListener('pointerleave',()=>{wPause=false});
-every(3000,()=>{if(!wPause&&!lbOpen&&inView(rail)) stepRail(1)});
-$$('#filters .fb').forEach(b=>b.addEventListener('click',()=>{$$('#filters .fb').forEach(x=>x.classList.toggle('on',x===b));renderWorks(b.dataset.f)}));
-document.addEventListener('keydown',e=>{if(lbOpen)return;if(document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#rail')){if(e.key==='ArrowRight'){e.preventDefault();stepRail(1)}if(e.key==='ArrowLeft'){e.preventDefault();stepRail(-1)}}});
-
-/* lightbox */
-const lb=$('#lb'), lbi=$('#lbi'), lbc=$('#lbc'); let lbOpen=false, li=0;
-function showLb(i){li=(i+list.length)%list.length;const w=list[li];lbi.src=A('assets/work/'+w[0]+'.webp');lbi.alt=w[2]+' · '+cap(w);lbc.innerHTML=esc(w[2])+'<span>'+esc(cap(w))+' · '+esc(L().piece)+'</span>'}
-function openLb(i){lbOpen=true;showLb(i);lb.classList.add('on');$('#lbx').focus()}
-function closeLb(){lbOpen=false;lb.classList.remove('on')}
-$('#lbx').addEventListener('click',closeLb);
-$('#lbp').addEventListener('click',()=>showLb(li-1));
-$('#lbn').addEventListener('click',()=>showLb(li+1));
-lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
-document.addEventListener('keydown',e=>{if(!lbOpen)return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')showLb(li+1);if(e.key==='ArrowLeft')showLb(li-1)});
 
 /* ---------- resultados ---------- */
 const big=$('#big'), bd=$('#bigdots'); let bi=0;
@@ -850,7 +784,7 @@ send.addEventListener('click',e=>{if(!$('#fn').value.trim()||!$('#fb').value.tri
 $('#cform').addEventListener('submit',e=>e.preventDefault());
 
 /* ---------- cambiar idioma ---------- */
-function refresh(){setWord();setTick();renderBrands();stepTexts();renderWorks(curF);bigLabels();setBig(bi,false);renderThumbs();showConv(ccv);upd();ferr.textContent='';if(lbOpen)showLb(li)}
+function refresh(){setWord();setTick();renderBrands();stepTexts();renderGallery();bigLabels();setBig(bi,false);renderThumbs();showConv(ccv);upd();ferr.textContent=''}
 $('#lang').addEventListener('click',e=>{const t=e.target.closest('[data-l]');const nl=t?t.dataset.l:(LANG==='es'?'en':'es');if(nl===LANG&&t)return;LANG=t?nl:(LANG==='es'?'en':'es');applyLang();refresh()});
 
 /* ---------- aparecer al scrollear + barras + contadores ---------- */
