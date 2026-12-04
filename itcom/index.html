@@ -176,6 +176,28 @@ h1,h2,h3,.disp{font-family:Montserrat,Inter,sans-serif;line-height:1.05;letter-s
 .gains strong{display:block;font:800 1rem/1.25 Montserrat,sans-serif}
 .gains span{color:var(--mut);font-size:.93rem}
 
+/* por qué */
+.why{padding-bottom:clamp(40px,5vw,72px)}
+.wgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.wc{background:var(--s1);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:16px;transition:border-color .3s,transform .3s,background .3s}
+.wc:hover,.wc.hot{border-color:rgba(255,107,26,.55);transform:translateY(-4px);background:linear-gradient(180deg,rgba(255,107,26,.08),var(--s1))}
+.wc>i{width:48px;height:48px;border-radius:14px;background:rgba(255,107,26,.14);color:var(--or);display:grid;place-items:center}
+.wc>i svg{width:24px;height:24px}
+.wc b{display:block;font:800 1.08rem/1.25 Montserrat,sans-serif;margin-bottom:6px}
+.wc span{color:var(--mut);font-size:.94rem}
+.ctaband{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(90deg,rgba(255,107,26,.18),rgba(255,107,26,.04));border:1px solid rgba(255,107,26,.4);border-radius:22px;padding:22px 26px}
+.ctaband p{font:900 clamp(1.2rem,2.2vw,1.6rem)/1.2 Montserrat,sans-serif}
+/* faq */
+.fgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.qs{display:grid;gap:12px}
+.qs details{background:var(--s1);border:1px solid var(--line);border-radius:16px;transition:border-color .3s}
+.qs details[open]{border-color:rgba(255,107,26,.45)}
+.qs summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;font:800 1.02rem/1.3 Montserrat,sans-serif;min-height:44px}
+.qs summary::-webkit-details-marker{display:none}
+.qs summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(255,107,26,.15);color:var(--or);font-size:1.2rem;transition:transform .3s}
+.qs details[open] summary::after{transform:rotate(45deg)}
+.qs details p{padding:0 20px 18px;color:var(--mut)}
+
 /* redes */
 .redes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
 .incl{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:26px 0 30px}
@@ -305,7 +327,8 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   .mmenu.on{transform:none;visibility:visible}
   .mmenu a{padding:14px 0;border-bottom:1px solid var(--line);font:700 1.05rem Montserrat,sans-serif}
   .mmenu a.btn{border:0;margin-top:14px}
-  .hgrid,.redes,.rgrid,.team,.ngrid,.cgrid,.h6grid{grid-template-columns:minmax(0,1fr)}
+  .hgrid,.redes,.rgrid,.team,.ngrid,.cgrid,.h6grid,.fgrid{grid-template-columns:minmax(0,1fr)}
+  .wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cm{position:static}
       .steps{position:static}
   .deck{height:470px;min-height:0}
@@ -320,6 +343,11 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   .card{width:58%}
   .chip{font-size:.76rem;padding:8px 11px}
   .gi{height:180px}
+  .wgrid{grid-template-columns:minmax(0,1fr)}
+  .wc{flex-direction:row;align-items:flex-start;padding:18px}
+  .wc>i{flex:none}
+  .ctaband{padding:20px}
+  .ctaband .btn{width:100%}
   .bar{grid-template-columns:86px minmax(0,1fr) 54px;font-size:.85rem}
   .strip{padding:34px 0 38px}
   .brand{gap:14px;padding:12px 22px 12px 12px;border-radius:18px}
@@ -404,6 +432,21 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
   <p data-i18n="strip">Marcas y equipos con los que trabajamos</p>
   <div class="mq"><div class="mq-t" id="brands"></div></div>
 </div>
+
+<!-- POR QUE -->
+<section class="band why" id="porque">
+  <div class="wrap">
+    <p class="kick rv" data-i18n="k7">Por qué ITCOM</p>
+    <h2 class="h2 rv" data-i18n="h2f">No somos una agencia más: <em>venimos del contenido</em></h2>
+    <p class="sub rv" data-i18n="s7">Antes de ser agencia creamos contenido propio que llegó a millones de personas. Esa experiencia es la que ponemos en tu marca.</p>
+    <div class="wgrid">
+      <div class="wc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg></i><div data-i18n="w1"><b>Sabemos qué se comparte</b><span>Hicimos videos con millones de vistas. Sabemos qué hace que la gente frene, mire y comparta.</span></div></div>
+      <div class="wc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></i><div data-i18n="w2"><b>Tu cuenta nunca queda quieta</b><span>Publicamos con un calendario fijo. Se terminó la cuenta abandonada.</span></div></div>
+      <div class="wc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></i><div data-i18n="w3"><b>Un solo equipo para todo</b><span>Estrategia, diseño, video y comunidad. No tenés que coordinar a nadie más.</span></div></div>
+      <div class="wc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg></i><div data-i18n="w4"><b>Números claros, todos los meses</b><span>Te mostramos qué funcionó, qué no y qué cambiamos. Sin vueltas.</span></div></div>
+    </div>
+  </div>
+</section>
 
 <!-- REDES -->
 <section class="band" id="redes">
@@ -494,6 +537,10 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
         <div><b data-n="4">4</b><span data-i18n="kp3">videos virales</span></div>
       </div>
     </div>
+    <div class="ctaband rv">
+      <p data-i18n="cb">¿Querés que tu marca sea la próxima?</p>
+      <a href="#contacto" class="btn btn-or" data-i18n="cbb">Quiero que manejen mis redes →</a>
+    </div>
   </div>
 </section>
 
@@ -520,6 +567,24 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
         <img src="assets/logos/notion.webp" alt="Notion" title="Notion">
         <img src="assets/logos/claude.webp" alt="Claude" title="Claude">
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="band faq" id="faq">
+  <div class="wrap fgrid">
+    <div>
+      <p class="kick rv" data-i18n="k8">Preguntas frecuentes</p>
+      <h2 class="h2 rv" data-i18n="h2g">Lo que todos <em>nos preguntan</em></h2>
+      <p class="sub rv" data-i18n="s8">¿Te queda otra duda? Escribinos por WhatsApp y te respondemos.</p>
+    </div>
+    <div class="qs">
+      <details class="rv" open><summary data-i18n="q1">¿Cuánto cuesta?</summary><p data-i18n="a1">Depende de cuánto contenido necesites por mes. Contanos de tu marca y te armamos una propuesta a medida, sin compromiso.</p></details>
+      <details class="rv"><summary data-i18n="q2">¿Tengo que hacer algo yo?</summary><p data-i18n="a2">Solo contarnos de tu negocio y pasarnos fotos o videos de tus productos cuando haga falta. Del resto nos encargamos nosotros.</p></details>
+      <details class="rv"><summary data-i18n="q3">¿En cuánto tiempo se ven resultados?</summary><p data-i18n="a3">Desde el primer mes tu cuenta se ve activa y ordenada. El crecimiento depende de cada marca: por eso medimos todos los meses y ajustamos.</p></details>
+      <details class="rv"><summary data-i18n="q4">¿Quién responde los comentarios y mensajes?</summary><p data-i18n="a4">Nosotros, con el tono de tu marca. Si una consulta necesita algo tuyo, como un pedido especial, te la pasamos enseguida.</p></details>
+      <details class="rv"><summary data-i18n="q5">¿Con qué rubros trabajan?</summary><p data-i18n="a5">Con marcas de todo tipo: industria, gastronomía, gimnasios, indumentaria y más. Cada cuenta tiene su propia estrategia.</p></details>
     </div>
   </div>
 </section>
@@ -599,7 +664,20 @@ const EN={
  tools:'Tools',k6:'Contact',h2e:"Let's talk about <em>your brand</em>",
  s6:"Tell us what your business does and what you need. We'll get back to you with a tailored proposal, no strings attached.",
  fh:'Tell us about your project',lfn:'Name',lfb:'Business',lfi:'Business Instagram (optional)',lfm:'Message',
- send:'Send via WhatsApp →',fnote:'WhatsApp opens with your message ready to send.',foot:'ITCOM · Communication agency · Buenos Aires'
+ send:'Send via WhatsApp →',fnote:'WhatsApp opens with your message ready to send.',foot:'ITCOM · Communication agency · Buenos Aires',
+ k7:'Why ITCOM',h2f:"We're not just another agency: <em>we come from content</em>",
+ s7:'Before becoming an agency, we created our own content that reached millions of people. That experience is what we bring to your brand.',
+ w1:'<b>We know what gets shared</b><span>We made videos with millions of views. We know what makes people stop, watch and share.</span>',
+ w2:'<b>Your account never goes quiet</b><span>We post on a fixed schedule. No more abandoned accounts.</span>',
+ w3:'<b>One team for everything</b><span>Strategy, design, video and community. No one else to coordinate.</span>',
+ w4:'<b>Clear numbers, every month</b><span>We show you what worked, what did not and what we changed. No fluff.</span>',
+ cb:'Want your brand to be next?',cbb:'I want you to run my socials →',
+ k8:'FAQ',h2g:'What everyone <em>asks us</em>',s8:'Any other questions? Message us on WhatsApp and we will get back to you.',
+ q1:'How much does it cost?',a1:'It depends on how much content you need each month. Tell us about your brand and we will put together a tailored proposal, no strings attached.',
+ q2:'Do I have to do anything?',a2:'Just tell us about your business and send us photos or videos of your products when needed. We take care of the rest.',
+ q3:'How soon will I see results?',a3:'From the first month your account looks active and organized. Growth depends on each brand, which is why we measure every month and adjust.',
+ q4:'Who replies to comments and messages?',a4:'We do, in your brand\'s tone. If a question needs your input, like a special order, we pass it on to you right away.',
+ q5:'What industries do you work with?',a5:'Brands of all kinds: industry, food, gyms, apparel and more. Every account gets its own strategy.'
 };
 const PH_EN={fn:'Your name',fb:'Your business name',fi:'@yourbusiness',fm:"Tell us a bit about what you're looking for…"};
 
@@ -624,36 +702,32 @@ const D={
   conv:'Conversation from ',err:'Please add your name and your business name.',wa:"Hi ITCOM! I'd like info about your services",
   msg:(n,b)=>"Hi ITCOM! I'm "+n+' from '+b+".\nI'm interested in having you run my business's social media."}
 };
-const DECK=['honest6-camisetas-del-dia','honest6-portugal','honest6-destacadas','resortes-alfredo','kiddo-burger','wakeup-prensa','itcom-red-social'];
+const DECK=['resortes-alfredo','kiddo-burger','itcom-visibilidad','wakeup-prensa','resortes-alfredo-historia','itcom-red-social'];
 const BRANDS=[['farenvehn.webp','Farenvehn','club'],['riot.webp','Riot Games','riot'],['redragon.webp','Redragon','colab'],['temu.svg','Temu','colab'],['platinogear.webp','PlatinoGear','colab'],['esportunity.webp','Esportunity','colab'],['oxen.webp','Oxen','team']];
 const WORKS=[
- ['honest6-camisetas-del-dia',619/1100,'Honest6','Indumentaria · Camisetas del día','Apparel · Shirts of the day','neg'],
- ['honest6-destacadas',619/1100,'Honest6','Indumentaria · Nuevo ingreso','Apparel · New arrivals','neg'],
- ['honest6-portugal',619/1100,'Honest6','Indumentaria · Colección Portugal','Apparel · Portugal collection','neg'],
- ['honest6-nuevo-ingreso',619/1100,'Honest6','Indumentaria · Nuevo ingreso','Apparel · New arrivals','neg'],
- ['honest6',619/1100,'Honest6','Indumentaria · Historia','Apparel · Story','neg'],
- ['resortes-alfredo',825/1100,'Resortes Alfredo','Industria · Post educativo','Industry · Educational post','neg'],
- ['wakeup-prensa',619/1100,'WAKE UP!','Gimnasio · Portada de reel','Gym · Reel cover','neg'],
- ['kiddo-burger',880/1100,'Hamburguesas Kiddo','Gastronomía · Lanzamiento con sorteo','Food · Launch with giveaway','neg'],
- ['resortes-alfredo-historia',619/1100,'Resortes Alfredo','Industria · Historia','Industry · Story','neg'],
- ['itcom-red-social',825/1100,'ITCOM','Marca propia · Post','Own brand · Post','itc'],
- ['itcom-visibilidad',880/1100,'ITCOM','Marca propia · Post','Own brand · Post','itc']
+ ['resortes-alfredo',825/1100,'Resortes Alfredo','Industria · Post educativo','Industry · Educational post'],
+ ['wakeup-prensa',619/1100,'WAKE UP!','Gimnasio · Portada de reel','Gym · Reel cover'],
+ ['kiddo-burger',880/1100,'Hamburguesas Kiddo','Gastronomía · Lanzamiento con sorteo','Food · Launch with giveaway'],
+ ['itcom-visibilidad',880/1100,'ITCOM','Marca propia · Post','Own brand · Post'],
+ ['honest6-camisetas-del-dia',619/1100,'Honest6','Indumentaria · Camisetas del día','Apparel · Shirts of the day'],
+ ['resortes-alfredo-historia',619/1100,'Resortes Alfredo','Industria · Historia','Industry · Story'],
+ ['itcom-red-social',825/1100,'ITCOM','Marca propia · Post','Own brand · Post']
 ];
 const BARS=[['Farenvehn',990,'990K'],['PlatinoGear',204,'204K'],['Esportunity',117,'117K'],['Redragon',70,'70K'],['Temu',35,'35K']];
 const THUMBS=[['farenvehn-386k','385,8K','Farenvehn'],['tatodin-297k','296,8K','@tatodin'],['farenvehn-340k','340,2K','Farenvehn'],['platinogear-128k','128,4K','PlatinoGear'],['esportunity-117k','117,3K','Esportunity'],['farenvehn-136k','135,9K','Farenvehn'],['tatodin-191k','191K','@tatodin'],['farenvehn-128k','128,3K','Farenvehn'],['platinogear-54k','54,1K','PlatinoGear'],['redragon','Redragon','*colab'],['temu','Temu','*colab']];
 const CONV={
  es:[
-  ['Argentina','martu.fc','M','¿La de Portugal blanca la tienen en talle M?','¡Hola Martu! Sí, te escribimos por privado con los talles que quedan.'],
+  ['Argentina','martu.r','M','¿Las zapatillas negras las tienen en 38?','¡Hola Martu! Sí, te escribimos por privado con los talles que quedan.'],
   ['México','cami.rm','C','¿Cuánto tarda el envío a Monterrey?','¡Hola Cami! Te mandamos por mensaje el tiempo exacto para tu ciudad y el seguimiento.'],
   ['España','lu.madrid','L','¿Hacéis envíos a Madrid?','¡Hola Lu! Sí, claro. Os escribimos por privado con todos los detalles.'],
   ['Argentina','fede.gym','F','¿Hasta qué hora abren los sábados?','¡Hola Fede! Te pasamos por privado los horarios de esta semana.'],
-  ['Colombia','nico.futbol','N','¿Es igual a la de la foto?','¡Sí, Nico! Te mandamos por privado fotos reales para que la veas bien.']],
+  ['Colombia','nico.ruiz','N','¿Es igual a la de la foto?','¡Sí, Nico! Te mandamos por privado fotos reales para que la veas bien.']],
  en:[
-  ['USA','jake.fc','J','Do you have the white Portugal jersey in size M?',"Hi Jake! Yes, we'll DM you the sizes we have left."],
+  ['USA','jake.m','J','Do you have the black sneakers in size 9?',"Hi Jake! Yes, we'll DM you the sizes we have left."],
   ['UK','ellie.ldn','E','How long does shipping to London take?',"Hi Ellie! We'll message you the exact time for your city and the tracking number."],
   ['Canada','sam.to','S','Do you ship to Toronto?',"Hi Sam! Yes, of course. We'll DM you all the details."],
   ['USA','mike.gym','M','What time do you close on Saturdays?',"Hi Mike! We'll DM you this week's opening hours."],
-  ['Australia','nick.fc','N','Is it the same as in the photo?',"Yes, Nick! We'll DM you real photos so you can see it up close."]]
+  ['Australia','nick.w','N','Is it the same as in the photo?',"Yes, Nick! We'll DM you real photos so you can see it up close."]]
 };
 
 /* ---------- idioma ---------- */
@@ -734,7 +808,7 @@ const cap=w=>LANG==='en'?w[4]:w[3];
 function renderGallery(){
   const it=w=>'<div class="gi"><img src="'+A('assets/work/'+w[0]+'.webp')+'" alt="'+esc(w[2]+' · '+cap(w)+' ('+L().piece.toLowerCase()+')')+'" loading="lazy"></div>';
   const r1=WORKS.filter((w,i)=>i%2===0).map(it).join(''), r2=WORKS.filter((w,i)=>i%2===1).map(it).join('');
-  $('#g1').innerHTML=r1.repeat(4); $('#g2').innerHTML=r2.repeat(4);
+  $('#g1').innerHTML=r1.repeat(8); $('#g2').innerHTML=r2.repeat(8);
 }
 
 /* ---------- resultados ---------- */
@@ -750,6 +824,10 @@ bdots.forEach(d=>d.addEventListener('click',()=>{setBig(+d.dataset.i,true);if(bi
 const maxB=Math.max(...BARS.map(b=>b[1]));
 $('#bars').innerHTML=BARS.map(b=>'<div class="bar"><b>'+esc(b[0])+'</b><span class="tr"><i data-w="'+Math.max(4,b[1]/maxB*100)+'"></i></span><em>'+esc(b[2])+'</em></div>').join('');
 function renderThumbs(){const th=THUMBS.map(t=>{const lab=t[2].charAt(0)==='*'?L().sub[t[2].slice(1)]:t[2];return '<div class="th"><img src="'+A('assets/thumbs/'+t[0]+'.webp')+'" alt="" loading="lazy"><span>'+esc(num(t[1]))+'<small>'+esc(lab)+'</small></span></div>'}).join('');$('#thumbs').innerHTML=th+th}
+
+/* ---------- por qué: tarjetas que se encienden ---------- */
+const wcs=$$('.wc'); let wi2=0;
+every(2600,()=>{wcs.forEach((c,k)=>c.classList.toggle('hot',k===wi2));wi2=(wi2+1)%wcs.length});
 
 /* ---------- comunidad: comentarios ---------- */
 const cmBody=$('#cmBody'), cmC=$('#cmCountry'), cmD=$('#cmDots'); let ccv=0, cmTimers=[];
