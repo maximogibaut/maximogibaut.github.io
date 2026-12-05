@@ -57,8 +57,11 @@ h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.06;letter-spacing
 /* fondo fijo con fotos */
 .stage{position:fixed;inset:0;z-index:-1;background:#0b0b0d;overflow:hidden}
 .par{position:absolute;inset:-24px;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.lyr{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.1);transition:opacity 1.3s ease,transform 12s linear}
-.lyr.on{opacity:1;transform:scale(1)}
+.lyr{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.4s ease;animation:kb 22s ease-in-out infinite alternate;will-change:transform}
+.lyr:nth-child(2){animation-delay:-7s}
+.lyr:nth-child(3){animation-delay:-14s}
+.lyr.on{opacity:1}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.16) translate(-1.5%,-1%)}}
 .bg-recepcion{background-image:url(assets/fondo-recepcion.webp)}
 .bg-oficinas{background-image:url(assets/fondo-oficinas.webp)}
 .bg-planta{background-image:url(assets/fondo-planta.webp)}
@@ -166,10 +169,10 @@ body.in-hero .veil.sec{opacity:0}
 
 /* productos: visor */
 .pv{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:16px;margin-top:30px;align-items:stretch}
-.ptabs{display:grid;gap:10px;align-content:start}
+.ptabs{display:grid;gap:10px;grid-template-rows:repeat(5,minmax(0,1fr))}
 .ptab{display:flex;align-items:center;gap:14px;text-align:left;padding:10px 14px 10px 10px;border-radius:16px;transition:border-color .25s,background .25s}
-.ptab img{width:64px;height:48px;object-fit:cover;border-radius:10px;flex:none;filter:grayscale(.6);transition:filter .3s}
-.ptab b{display:block;font:800 1.02rem/1.2 Montserrat,sans-serif}
+.ptab img{width:96px;height:100%;max-height:76px;min-height:48px;object-fit:cover;border-radius:10px;flex:none;filter:grayscale(.6);transition:filter .3s}
+.ptab b{display:block;font:800 1.08rem/1.2 Montserrat,sans-serif}
 .ptab small{display:block;color:var(--dim);font-size:.8rem}
 .ptab:hover{border-color:var(--line2)}
 .ptab.on{border-color:var(--red);background:rgba(60,12,14,.7)}
@@ -210,6 +213,16 @@ body.in-hero .veil.sec{opacity:0}
 
 /* clientes */
 .cli{overflow:hidden}
+.clhd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px;align-items:center}
+.big60{background:var(--red);color:#fff;border-radius:22px;padding:22px 30px 20px;text-align:center;box-shadow:0 30px 60px -28px rgba(227,27,35,.75);transform:rotate(-2deg)}
+.big60 b{display:block;font:900 italic clamp(4.2rem,9vw,7.2rem)/.9 Montserrat,sans-serif;letter-spacing:-.04em}
+.big60 span{display:block;font:800 .95rem/1.2 Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+a.hs{display:block;transition:background .25s}
+a.hs:hover{background:rgba(227,27,35,.12)}
+a.hs em{display:block;font:800 .74rem/1 Montserrat,sans-serif;font-style:normal;color:var(--red2);margin-top:8px}
+a.badge{transition:transform .25s}
+a.badge:hover{transform:translateY(-3px)}
+a.badge em{display:block;font:800 .74rem/1 Montserrat,sans-serif;font-style:normal;margin-top:8px;opacity:.9}
 .cli .tag{display:inline-block;margin-top:14px;font:700 .7rem/1 Inter,sans-serif;color:var(--mut);border:1px dashed var(--line2);border-radius:999px;padding:6px 10px}
 .mrow{overflow:hidden;margin-top:26px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .mrow+.mrow{margin-top:14px}
@@ -347,13 +360,15 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:rgba(8,8,10,.9
   .mmenu a{padding:14px 0;border-bottom:1px solid var(--line);font:700 1.05rem Montserrat,sans-serif}
   .mmenu a.btn{border:0;margin-top:14px}
   .emp,.cgrid,.ctg,.pv,.hgrid,.faq{grid-template-columns:minmax(0,1fr)}
+  .clhd{grid-template-columns:minmax(0,1fr);gap:22px}
+  .big60{justify-self:start;padding:16px 24px}
   .apgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .side{display:none}
   .qq{max-width:560px}
-  .ptabs{grid-template-columns:repeat(5,minmax(150px,1fr));overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+  .ptabs{grid-template-columns:repeat(5,minmax(150px,1fr));grid-template-rows:auto;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
   .ptabs::-webkit-scrollbar{display:none}
   .ptab small{display:none}
-  .ptab img{width:44px;height:34px}
+  .ptab img{width:44px;height:34px;min-height:0}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .track{display:none}
   .hstats{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -463,7 +478,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:rgba(8,8,10,.9
   </div>
   <div class="hfoot">
     <div class="wrap hstats">
-      <div class="hs"><b><i>+</i><span data-n="60" style="display:inline;color:inherit;font-size:inherit;margin:0">60</span></b><span>años en la industria</span></div>
+      <a class="hs" href="#clientes"><b><i>+</i><span data-n="60" style="display:inline;color:inherit;font-size:inherit;margin:0">60</span></b><span>años en la industria</span><em>Con quiénes trabajamos →</em></a>
       <div class="hs"><b>ISO 9001</b><span>procesos bajo norma</span></div>
       <div class="hs"><b>CNC</b><span>producción automatizada</span></div>
       <div class="hs"><b>Todo el país</b><span>venta mayorista y envíos</span></div>
@@ -479,7 +494,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:rgba(8,8,10,.9
   <div class="wrap emp">
     <div class="ph rv">
       <img src="assets/empresa-maquina.webp" alt="Máquina CNC formando un resorte" loading="lazy">
-      <div class="badge"><b data-n="60" data-pre="+">+60</b><span>años fabricando resortes</span></div>
+      <a class="badge" href="#clientes"><b data-n="60" data-pre="+">+60</b><span>años fabricando resortes</span><em>Ver clientes →</em></a>
     </div>
     <div>
       <p class="kick rv">Empresa</p>
@@ -526,11 +541,14 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:rgba(8,8,10,.9
 
 <!-- CLIENTES -->
 <section class="band cli" id="clientes" data-bg="1">
-  <div class="wrap">
-    <p class="kick rv">Clientes</p>
-    <h2 class="h2 rv">Hemos trabajado <em>con</em></h2>
-    <p class="sub rv">Fabricantes, distribuidores y mayoristas de distintos rubros.</p>
-    <span class="tag rv">Nombres de ejemplo</span>
+  <div class="wrap clhd">
+    <div class="big60 rv"><b data-n="60" data-pre="+">+60</b><span>años de trayectoria</span></div>
+    <div>
+      <p class="kick rv">Clientes</p>
+      <h2 class="h2 rv">Más de 60 años trabajando <em>con la industria</em></h2>
+      <p class="sub rv">Hemos trabajado con fabricantes, distribuidores y mayoristas de distintos rubros.</p>
+      <span class="tag rv">Nombres de ejemplo</span>
+    </div>
   </div>
   <div class="mrow rv"><div class="mq-t" id="cl1"></div></div>
   <div class="mrow rev rv"><div class="mq-t" id="cl2"></div></div>
