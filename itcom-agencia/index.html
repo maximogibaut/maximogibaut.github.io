@@ -332,11 +332,15 @@ h1,h2,h3,.disp{font-family:Montserrat,Inter,sans-serif;line-height:1.05;letter-s
 /* nfc */
 .nfc{background:linear-gradient(180deg,var(--bg),#130d0a 50%,var(--bg))}
 .ngrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
-.prodrow{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:18px;align-items:center;margin:26px 0 6px;background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:14px}
+.prodrow{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:18px;align-items:center;margin:24px 0 26px;background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:14px}
 .prodrow img{width:100%;border-radius:12px}
 .prodrow ul{list-style:none;display:grid;gap:10px}
 .prodrow b{display:block;font:800 .95rem/1.2 Montserrat,sans-serif}
 .prodrow span{font-size:.86rem;color:var(--mut)}
+.prodrow .how{margin:0;gap:12px}
+.prodrow .how li{gap:12px}
+.prodrow .how li b{width:32px;height:32px;font-size:.9rem}
+.prodrow .how li span{font-size:.95rem;line-height:1.3}
 .how{list-style:none;display:grid;gap:12px;margin:28px 0}
 .how li{display:flex;gap:16px;align-items:center}
 .how li b{flex:none;width:42px;height:42px;border-radius:50%;background:var(--or);color:#160b04;display:grid;place-items:center;font:900 1.05rem Montserrat,sans-serif}
@@ -345,7 +349,7 @@ h1,h2,h3,.disp{font-family:Montserrat,Inter,sans-serif;line-height:1.05;letter-s
 .for span{font-size:.86rem;padding:8px 13px;border-radius:999px;border:1px solid var(--line2);color:#e9e1da}
 .why{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--mut);margin-bottom:28px;font-size:.95rem}
 .why b{color:var(--ink)}
-.stage{position:relative;height:460px;border-radius:28px;background:radial-gradient(420px 300px at 30% 70%,rgba(255,107,26,.22),transparent 70%),var(--s1);border:1px solid var(--line);overflow:hidden;--tx:-140px;--ty:58px}
+.stage{position:relative;height:420px;border-radius:28px;background:radial-gradient(420px 300px at 30% 70%,rgba(255,107,26,.22),transparent 70%),var(--s1);border:1px solid var(--line);overflow:hidden;--tx:-140px;--ty:36px}
 .stage .demo{position:absolute;top:16px;left:18px;font:700 .74rem/1 Montserrat,sans-serif;color:var(--dim)}
 .nc{position:absolute;left:10%;bottom:42px;width:196px;aspect-ratio:.72;border-radius:16px;padding:16px 14px 12px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px;transform:rotate(-4deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.9);transition:background .6s,color .6s}
 .nc::after{content:"";position:absolute;left:-9%;right:-9%;bottom:-15px;height:15px;border-radius:0 0 10px 10px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.07));clip-path:polygon(7% 0,93% 0,100% 100%,0 100%)}
@@ -618,22 +622,15 @@ footer{border-top:1px solid var(--line);padding:40px 0;background:#080706}
     <div>
       <p class="kick rv" data-i18n="k9">Servicio 02</p>
       <h2 class="h2 rv" data-i18n="h2h">Más reseñas en Google, <em>con un toque</em></h2>
-      <p class="sub rv" data-i18n="s9">Un display para el mostrador, la caja o las mesas. Tu cliente acerca el celular o escanea el QR y se le abre directo tu página para calificarte. Sin buscarte, sin descargar nada.</p>
+      <p class="sub rv" data-i18n="s9">Un display para tu mostrador, en negro o blanco. Tu cliente acerca el celular o escanea el QR y te deja la reseña en segundos.</p>
       <div class="prodrow rv">
         <img src="assets/nfc-display.webp" alt="Display NFC para reseñas de Google en negro y en blanco" loading="lazy">
-        <ul>
-          <li data-i18n="pr1"><b>Tocá o escaneá</b><span>Funciona por NFC y también tiene QR para los celulares que no lo tienen.</span></li>
-          <li data-i18n="pr2"><b>Negro o blanco</b><span>Para la caja, el mostrador o las mesas.</span></li>
-          <li data-i18n="pr3"><b>Directo a tu perfil</b><span>Lleva a la página para reseñarte en Google.</span></li>
-        </ul>
+        <ol class="how">
+          <li><b>1</b><span data-i18n="hw1">Acerca el celular o escanea el QR</span></li>
+          <li><b>2</b><span data-i18n="hw2">Se abre tu perfil de Google</span></li>
+          <li><b>3</b><span data-i18n="hw3">Elige las estrellas y listo</span></li>
+        </ol>
       </div>
-      <ol class="how">
-        <li class="rv"><b>1</b><span data-i18n="hw1">El cliente acerca el celular o escanea el QR</span></li>
-        <li class="rv"><b>2</b><span data-i18n="hw2">Se abre tu perfil de Google para reseñar</span></li>
-        <li class="rv"><b>3</b><span data-i18n="hw3">Elige las estrellas, escribe y listo</span></li>
-      </ol>
-      <p class="why rv" data-i18n="whyn"><b>¿Por qué importa?</b> La gente elige dónde comprar mirando las reseñas. Cuantas más tengas, y más recientes, más confianza das cuando alguien te encuentra en Google Maps.</p>
-      <div class="for rv" data-i18n="forn"><span>Gastronomía</span><span>Barberías y estética</span><span>Gimnasios</span><span>Comercios</span><span>Alojamientos</span><span>Consultorios</span></div>
       <a href="#contacto" class="btn btn-or rv" data-svc="nfc" data-i18n="nfcbtn">Pedir mis tarjetas →</a>
     </div>
     <div class="rv">
@@ -871,9 +868,9 @@ const EN={
  n7:'Plans',k10:'Express check-up',h2i:'How are <em>your socials</em> doing?',s10:"Answer 5 questions and in one minute we'll tell you what your account is missing. No sign-up.",
  k11:'Plans',h2j:'Choose how <em>to start</em>',s11:'Every plan includes strategy and a monthly report. The price depends on how much content you need: message us and we will send it to you.',
  k9:'Service 02',h2h:'More Google reviews, <em>with one tap</em>',
- s9:'A display for your counter, register or tables. Your customer taps their phone or scans the QR and your review page opens right away. No searching, no downloads.',
+ s9:'A display for your counter, in black or white. Your customer taps their phone or scans the QR and leaves you a review in seconds.',
  pr1:'<b>Tap or scan</b><span>Works with NFC and also has a QR code for phones without it.</span>',pr2:'<b>Black or white</b><span>For the register, the counter or the tables.</span>',pr3:'<b>Straight to your profile</b><span>Takes people to your Google review page.</span>',
- hw1:'The customer taps their phone or scans the QR',hw2:'Your Google profile opens, ready for a review',hw3:'They pick the stars, write and done',
+ hw1:'Tap the phone or scan the QR',hw2:'Your Google profile opens',hw3:'Pick the stars and done',
  whyn:'<b>Why does it matter?</b> People choose where to buy by looking at reviews. The more you have, and the more recent, the more trust you build when someone finds you on Google Maps.',
  forn:'<span>Restaurants and cafés</span><span>Barbers and beauty</span><span>Gyms</span><span>Shops</span><span>Lodging</span><span>Clinics</span>',
  nfcbtn:'Order my displays →',demo:'Demo · tap the button',ncttl:'Leave us a review!',nctap:'Tap or scan',lockm:'Hold your phone near the display',
